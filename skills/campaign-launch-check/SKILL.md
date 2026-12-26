@@ -85,7 +85,7 @@ Each final URL is opened, on a phone where a browser tool allows it, and the for
 | Go | Critical checks pass and nothing else fails |
 | Not decided | A critical check is Not checked. Name what is needed to settle it |
 
-Read the table from the top and take the first row that fits. When a critical check is Not checked and only smaller ones fail, the verdict is Not decided, and the smaller fixes are listed under it.
+No go outranks everything. After it comes Not decided, so a critical check that is Not checked beats Go after fixes, and the smaller fixes are listed under it.
 
 ### 6. Order the fixes
 
