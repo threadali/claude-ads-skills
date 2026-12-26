@@ -1,0 +1,5 @@
+Conversion action,Conversion source,Goal,Action optimization,Count,Conversions
+Purchase,Website,Purchase,Primary,Every,50
+GA4 purchase,Google Analytics,Purchase,Primary,Every,46
+Add to cart,Website,Add to cart,Secondary,Every,310
+Contact page view,Website,Contact,Secondary,One,120

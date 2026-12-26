@@ -1,89 +1,110 @@
 # Google Ads audit checks
 
-Forty four checks in eight areas. Work top to bottom, because a problem higher up explains symptoms lower down.
+Seventy seven checks in eight areas. Work top to bottom, because a problem higher up explains symptoms lower down. Each line says what to look at, what counts as a fault and what to do. The longer method for a fix is in `references/fixes.md` where the line says so.
+
+Menu names move often. The names here are the ones in use when this list was written in December 2026. Confirm a setting in Google's own help pages before telling anyone it is wrong.
 
 ## 1. Conversion tracking
 
-| # | Check |
-|---|---|
-| 1.1 | Primary conversion actions are real outcomes such as purchases, qualified leads, booked calls or phone calls over a set length |
-| 1.2 | Page views, button clicks and time on site are secondary, so bidding ignores them |
-| 1.3 | No outcome is counted by two primary actions, for example an imported analytics event and a Google Ads tag for the same form |
-| 1.4 | Count is set to one per click for leads and every for purchases |
-| 1.5 | Purchase value and currency are passed, and the value matches the order total the business reports on |
-| 1.6 | Enhanced conversions are on, and consent mode is in place where the law asks for consent |
-| 1.7 | Auto tagging is on and the analytics property is linked |
-| 1.8 | Lead businesses send qualified or closed leads back from the CRM, or have a reason not to |
+Open the list of conversion actions and read every row, including the ones with no conversions.
+
+- [ ] **1.1 Primary actions are real outcomes.** Read the name, category and source of each primary action. Right is a purchase, a sent lead form, a booked call or a phone call over a set length. **Fault** is a page view, a button click, a scroll, time on site or a visit to the contact page set as primary. **Fix** by moving it to secondary and making the real outcome primary. This makes bidding relearn.
+- [ ] **1.2 Helper actions are secondary.** Add to cart, begin checkout, file download and similar may be recorded. **Fault** is one of them being primary beside the real outcome, so a cart counts like a sale. **Fix** by setting it to secondary. The exception is an account too small to learn from sales, where one earlier step is used on purpose and written down.
+- [ ] **1.3 One outcome is counted by one primary action.** Look for two primary rows in one category with different sources, such as a Google Ads tag and an imported analytics event. **Fault** is the same order or form reaching both. Prove it with a test conversion or by comparing the daily counts, which move together when they are doubles. **Fix** by keeping the one with the better value data and setting the other to secondary.
+- [ ] **1.4 The count setting fits.** Leads count one per click and purchases count every. **Fault** is a lead form on every, where one person sending the form three times makes three leads, or a shop on one, where a second order after the same click vanishes. **Fix** the count setting on the action. Past numbers do not change.
+- [ ] **1.5 Value and currency are right.** Compare ten conversions, or one day's total, with the order system. **Fault** is one fixed value for every order, a value with tax or delivery when the business reports without, a missing currency, or a total that differs with no explanation. **Fix** the value sent by the tag and write down what the value includes.
+- [ ] **1.6 Enhanced conversions and consent are handled.** Read the diagnostics on the action. **Fault** is enhanced conversions off with no reason, a diagnostics warning nobody opened, or a site that shows a consent banner while the tag ignores the answer. **Fix** through `conversion-tracking-setup`. Which countries need consent is a question for the business and its adviser.
+- [ ] **1.7 Auto tagging is on and analytics is linked.** Check the account settings, then click a live ad preview or a tagged URL and see that the click ID survives to the landing page. **Fault** is auto tagging off, or a redirect that strips the ID. **Fix** the setting or the redirect.
+- [ ] **1.8 Lead quality comes back.** Look for an imported action for qualified or closed leads. **Fault** is a lead business that bids on raw forms while the CRM knows which ones were junk. **Fix** by sending back at least one later stage. When volume is too low to bid on it, import it as secondary and read it.
+- [ ] **1.9 The conversion window fits the sale.** Compare the click window with the real time from first click to sale. **Fault** is a short window on a product people think about for weeks, or a different window on two actions that are compared. **Fix** the window and note the date, because later totals will differ from earlier ones.
+- [ ] **1.10 Each primary action is alive.** Read the status and the date it last recorded. **Fault** is a primary action marked inactive or silent for longer than its normal gap between conversions. **Fix** by tracing the tag. If the form or page is gone for good, set the action to secondary.
+- [ ] **1.11 Campaign goals match the account goals.** Open the goal setting inside each campaign. **Fault** is a campaign that optimises for a different or an old goal with no written reason. **Fix** by returning it to the account goals or writing the reason down.
+- [ ] **1.12 Calls are counted when they are long enough.** Read the minimum call length and listen to or ask about real calls. **Fault** is a length so short that wrong numbers and voicemail count. **Fix** by setting the length just above a call that is plainly not a customer. Many teams start near 60 seconds and adjust from their own call log.
+- [ ] **1.13 The count was compared with the business's own records.** Same dates, same time zone. **Fault** is Google Ads alone reporting more sales than the business took from every source, or a gap nobody can explain. **Fix** through `conversion-tracking-audit`. Without the records this is Not checked, and results stay in doubt.
 
 ## 2. Structure
 
-| # | Check |
-|---|---|
-| 2.1 | Brand searches sit in their own campaign, apart from other searches |
-| 2.2 | Campaigns are split only where budget, location, language or goal truly differ |
-| 2.3 | Ad groups hold one theme each, and no ad group holds a single keyword without a reason |
-| 2.4 | No two campaigns or ad groups bid on the same search with the same match type |
-| 2.5 | Location targeting uses presence, meaning people in or regularly in the area, unless interest in the area is wanted |
-| 2.6 | Search campaigns have the Display Network off, and search partners were reviewed on their own numbers |
-| 2.7 | Names follow one pattern, so reports can be filtered by name |
+- [ ] **2.1 Brand searches sit apart.** Read the keywords of each search campaign. **Fault** is the company name in a campaign with general keywords, where cheap brand sales hide expensive general ones. **Fix** with a brand campaign and the brand terms as negatives in the others.
+- [ ] **2.2 Campaigns are split for a reason.** For each split ask what differs, which should be budget, place, language, goal or margin. **Fault** is a split by match type, by device or by a tiny product difference that leaves each part with too few conversions. **Fix** by merging the smallest into the closest, one pair at a time.
+- [ ] **2.3 Each ad group holds one theme.** Read the keywords and ask whether one ad could answer all of them. **Fault** is an ad group mixing buyers of different things, or dozens of ad groups of one keyword with no reason. **Fix** by moving the odd keywords to a group whose ad and page fit.
+- [ ] **2.4 Nothing bids against itself.** Use the duplicates table from the script. **Fault** is the same keyword and match type live in two ad groups that reach the same people. **Fix** by keeping the one with the better page and history and pausing the other. The same keyword in two campaigns for two countries is not a fault.
+- [ ] **2.5 Location targeting means people in the place.** Open location options in each campaign, not only the list of places. **Fault** is the setting that also reaches people who only show interest in the area, for a business that serves the area. **Fix** by choosing presence. Leave it wide for hotels, moving firms and others whose buyers are elsewhere.
+- [ ] **2.6 Networks were chosen.** **Fault** is a search campaign with the Display Network on, or search partners on and never read apart. **Fix** by turning Display off in search campaigns. Segment results by network, then keep or drop partners on their own cost per conversion.
+- [ ] **2.7 Names follow one pattern.** Someone should be able to filter by network, brand or non brand, place and theme. **Fault** is Campaign 1, copies with "#2" left in the name, or a name that says one country while the setting says another. **Fix** by renaming. Check first that no report, rule or script relies on the old name.
+- [ ] **2.8 Languages fit the customers.** **Fault** is a language setting that leaves out people the business serves, or ads in one language that lead to a page in another. **Fix** the setting, or split by language when both the ad and the page exist in each.
+- [ ] **2.9 Schedule and device settings are deliberate.** Look for hours switched off and for device adjustments. **Fault** is a schedule set for a former opening time, or a device cut to nothing with no evidence. **Fix** by restoring all hours and devices unless the business's own results justify the limit. For call only goals, match the hours the phone is answered.
+- [ ] **2.10 Old tests are closed.** List experiments, drafts and campaigns that spend under about one conversion's worth a month. **Fault** is an experiment that ended and still splits traffic, or a forgotten campaign that spends. **Fix** by applying or ending the test and writing down what it showed.
+- [ ] **2.11 The brand split really holds.** Read search terms in both kinds of campaign. **Fault** is brand searches, product names or misspellings showing up in non brand, Shopping or Performance Max. **Fix** with negatives in search and Shopping campaigns and brand exclusions in Performance Max.
 
 ## 3. Keywords and search terms
 
-| # | Check |
-|---|---|
-| 3.1 | Match types fit the conversion volume. Broad match runs only with conversion based bidding and enough conversions to learn from |
-| 3.2 | The search terms report was reviewed in the last 30 days |
-| 3.3 | Most visible spend goes to searches the business wants |
-| 3.4 | Account level and campaign level negative lists exist and are attached |
-| 3.5 | No negative keyword blocks a search that converts |
-| 3.6 | Keywords with spend and no impressions, or with low quality score parts, were reviewed |
+- [ ] **3.1 Match types fit the volume.** **Fault** is broad match with manual or click based bidding, or broad match in a campaign that gets only a few conversions a month. **Fix** by moving the keywords to phrase or exact until volume is steady. As a working rule from practice, broad match is worth testing from about 30 conversions a month in the campaign.
+- [ ] **3.2 Search terms were reviewed in the last 30 days.** Look for recent negatives in the change history. **Fault** is no sign of a review. **Fix** by running `search-terms-mining` now and setting a date for the next.
+- [ ] **3.3 Most visible spend goes to wanted searches.** Read the top 50 search terms by cost, one by one, and mark each wanted, unwanted or unclear. **Fault** is a fair share of the spend on unwanted ones. State the share. **Fix** with negatives when the word is wrong, and with match types when the keyword is too loose.
+- [ ] **3.4 Negative lists exist and are attached.** Open each list and read which campaigns use it. **Fault** is no list, or a list attached to nothing, or new campaigns that never got it. **Fix** by attaching it. Check for conflicts first with 3.5 and 3.7.
+- [ ] **3.5 No negative blocks a search that converts.** Compare every negative with the converting terms from a period before it was added as well as now, because a blocked search no longer appears in the report. **Fault** is a match. **Fix** by narrowing the negative to phrase or exact, or removing it.
+- [ ] **3.6 Weak keywords were dealt with.** List keywords that spent more than the target cost with no conversion, those with no impressions for the window and those with a below average Quality Score part. **Fault** is high spend with nobody asking why. **Fix** by reading the search terms, then the page, then the bid, in that order.
+- [ ] **3.7 No negative blocks the account's own keywords.** Compare the negative lists with the live keywords. **Fault** is a keyword that can never show because a list blocks it. **Fix** by moving the negative to the campaigns that need it.
+- [ ] **3.8 The hidden share is known.** Divide clicks with a visible search term by all search clicks for the same campaigns and dates. There is no fixed good number. **Fault** is a report that treats the visible part as everything, or a share that fell sharply. **Fix** by stating it each time and checking what changed on the date it fell.
+- [ ] **3.9 Low search volume and near copies are tidy.** **Fault** is hundreds of keywords that differ by a plural or a word order and never show. **Fix** by keeping one per meaning. It saves reading time and not money, so it belongs in the small list.
 
 ## 4. Bidding and budget
 
-| # | Check |
-|---|---|
-| 4.1 | The bid strategy fits the volume. Target based strategies have enough recent conversions to learn from |
-| 4.2 | Targets sit close to what the campaign has actually achieved, not at a wished for number |
-| 4.3 | Campaigns that beat the target are not limited by budget while weaker ones spend freely |
-| 4.4 | Impression share lost to budget and lost to rank were read apart |
-| 4.5 | Targets and budgets are not changed every few days |
+- [ ] **4.1 The bid strategy fits the volume.** Count conversions per campaign in the last 30 days. **Fault** is a target cost or target return strategy with a handful. **Fix** by merging campaigns, using an earlier conversion step or running without a target until volume is there. As a working rule from practice, about 30 a month gives a target something to hold on to. State that it is a rule of thumb.
+- [ ] **4.2 Targets sit near what was achieved.** Compare the target with the real result for the last full period. **Fault** is a target cost far under the real one, which shows as falling impressions, or a target so loose that it does nothing. **Fix** in small steps, ideally of 10% to 20%, with a full conversion delay between them.
+- [ ] **4.3 Winners are not capped while losers spend.** Use the campaign table from the script. **Fault** is a campaign that beats the target and loses impressions to budget, beside one over target with money left. **Fix** by moving budget from the second to the first in steps. Leave brand out of this comparison.
+- [ ] **4.4 Lost impression share was split by cause.** **Fault** is a report that says share is low without saying why. Lost to budget needs money or a tighter campaign. Lost to rank needs a better bid, ad or page. **Fix** the right cause. More budget does nothing for a rank problem.
+- [ ] **4.5 Targets and budgets are left to settle.** Count changes in the change history for each campaign. **Fault** is a change every few days, often in opposite directions. **Fix** by agreeing one review day a week and one change at a time.
+- [ ] **4.6 Shared budgets are chosen.** **Fault** is a shared budget where one campaign drinks most of it, or a brand campaign sharing with general ones. **Fix** by giving the important campaign its own budget. Set the new daily figure from what it really spent.
+- [ ] **4.7 Bid limits are not choking delivery.** Open portfolio strategies and read the maximum and minimum bid. **Fault** is a limit under the usual cost per click, set long ago. **Fix** by raising it to what `ads-unit-economics` says is affordable, or removing it.
+- [ ] **4.8 Strategy status was read.** **Fault** is a campaign marked as learning or limited for weeks with no action. **Fix** the cause named in the status, which is usually too few conversions, a tight target or a small budget.
+- [ ] **4.9 Old corrections are gone.** Look for seasonality adjustments and data exclusions. **Fault** is one with the wrong dates, or a tracking outage with no exclusion. **Fix** the dates. Seasonality adjustments are for short events and not for a whole season.
+- [ ] **4.10 Return is read without brand.** Work out cost per conversion with and without brand campaigns. **Fault** is a good account average that rests on people who already knew the name. **Fix** by reporting the two apart from now on and judging growth on the second.
 
 ## 5. Ads and assets
 
-| # | Check |
-|---|---|
-| 5.1 | Every ad group has an approved responsive search ad with most headline and description slots filled |
-| 5.2 | Headlines say different things, so any mix of them reads well |
-| 5.3 | Pinning is used only where a brand or legal line must show |
-| 5.4 | Sitelinks, callouts, structured snippets, images, business name and logo are in place, plus call or lead form assets where they fit |
-| 5.5 | No ad or asset is disapproved or limited |
+- [ ] **5.1 Every live ad group has an approved ad.** **Fault** is an ad group whose only responsive search ad is disapproved, paused or missing, or an ad with only a few headlines. **Fix** by filling most of the headline and description slots through `responsive-search-ads`.
+- [ ] **5.2 Headlines say different things.** Read all of them aloud. **Fault** is the same claim in five wordings, or two lines that read badly side by side. **Fix** so the set covers what it is, who it is for, proof, price or offer, and the next step.
+- [ ] **5.3 Pins are few and justified.** **Fault** is every line pinned, which leaves one fixed ad, or a pin nobody can explain. **Fix** by unpinning all but a legal or brand line. Pin two or three lines to one position when that position must hold a certain message.
+- [ ] **5.4 Assets are complete.** Check sitelinks, callouts, structured snippets, images, business name, logo, and call or lead form where they fit. **Fault** is a missing type on a high spend campaign, or four sitelinks that lead to one page. **Fix** by adding them at account level first and overriding only where a campaign needs its own.
+- [ ] **5.5 Nothing is disapproved or limited.** Filter ads and assets by approval status and open each reason. **Fault** is any item on a live campaign with an unread reason. **Fix** through `ad-policy-disapprovals`.
+- [ ] **5.6 The ad tells the truth of the page.** Put each price, discount, delivery promise, rating and number in the ad beside the page. **Fault** is any that differs or cannot be found. **Fix** the ad today, then ask which value is right.
+- [ ] **5.7 No offer has expired.** Search ads, promotion assets, sitelinks and image text for years, months, season names and sale words. **Fault** is an ended sale still running. **Fix** by pausing the line. Give every future offer an end date when it is created.
+- [ ] **5.8 Automatically made assets were read.** Filter assets by source. **Fault** is a line the business would never say, a wrong claim, or a page nobody wanted. **Fix** by removing the asset, and switch the feature off when it keeps happening.
+- [ ] **5.9 Assets sit at the right level.** **Fault** is a sitelink for one country shown in all, or a campaign with one old asset that hides the good account level set. **Fix** by removing the lower level copy.
 
 ## 6. Landing pages
 
-| # | Check |
-|---|---|
-| 6.1 | Final URLs load without errors or long redirect chains |
-| 6.2 | The page repeats the promise of the ad and the search |
-| 6.3 | The page is quick and usable on a phone, and the form or checkout completes |
-| 6.4 | Conversion rate by landing page was read, and the weakest high spend page is named |
+- [ ] **6.1 Every final URL loads.** Open each distinct URL that has spend. **Fault** is an error, a redirect to the home page, a sold out product or a chain of redirects. **Fix** the URL in the ad and the page on the site, and pause the ad today when the page is dead.
+- [ ] **6.2 The page repeats the promise.** Read the top search term, the ad and the first screen of the page together. **Fault** is a page that does not mention the thing searched for, or a general home page. **Fix** by choosing a closer page first and writing a new one second.
+- [ ] **6.3 It works on a phone.** Open it at phone width, on mobile data if possible. **Fault** is a slow first screen, a banner or chat bubble over the button, a form field that opens the wrong keyboard, or a price only visible after much scrolling. **Fix** through `ad-landing-page-check`.
+- [ ] **6.4 Results by page were read.** Use the landing pages report. **Fault** is a high spend page with a conversion rate far under its neighbours for the same kind of search. **Fix** by sending the ads to the better page as a test. Compare only pages with enough clicks to judge.
+- [ ] **6.5 Tracking additions do not break the URL.** Read the tracking template and suffix at every level, then load the full URL. **Fault** is a page that errors or loses the click ID with the extras on. **Fix** at the level where the old template sits.
+- [ ] **6.6 Sitelinks and assets were opened too.** **Fault** is a sitelink to a removed page, a wrong language or a tracking page. **Fix** the URL or remove the sitelink.
+- [ ] **6.7 The way to get in touch works.** Follow the form, call and chat to the point just before sending. Ask before sending a real test. **Fault** is an error, no thank you message, a number that nobody answers during ad hours, or leads that go to a former employee's inbox. **Fix** the route and then prove it with one approved test.
 
 ## 7. Performance Max and Shopping
 
-| # | Check |
-|---|---|
-| 7.1 | Brand terms are handled on purpose, with brand exclusions or a clear reason to leave them in |
-| 7.2 | Asset groups are split by product theme and each has its own images, video and text |
-| 7.3 | Final URL expansion was reviewed and unwanted pages are excluded |
-| 7.4 | Merchant Center shows no account level issue and disapproved products are known by cause |
-| 7.5 | Search term and placement insights were read, and Performance Max is not just taking credit from Search or Shopping |
-| 7.6 | New customer settings match how the business values new and returning buyers |
+Mark the whole area as Does not apply when neither runs.
+
+- [ ] **7.1 Brand is handled on purpose.** **Fault** is no brand exclusion and no written reason. **Fix** by adding the exclusion as a test with the brand campaign ready to pick up those searches. Expect the reported return to fall and look at total sales.
+- [ ] **7.2 Asset groups follow product themes.** **Fault** is one group for the whole shop, or several groups with the same images and text. **Fix** by splitting where the message really differs, and only as far as volume allows.
+- [ ] **7.3 Pages it may use were chosen.** Read final URL expansion and the landing page report. **Fault** is spend on careers, returns, blog or login pages. **Fix** with URL exclusions, or turn expansion off when only a few pages should ever show.
+- [ ] **7.4 Merchant Center is healthy.** **Fault** is any account level warning, or disapproved products nobody has sorted by cause. **Fix** by cause and not by product, because one feed rule often clears hundreds.
+- [ ] **7.5 It earns its credit.** Read search term, placement and channel reporting for the campaign. **Fault** is most of its sales coming from brand searches, or Search and standard Shopping falling by as much as Performance Max rose. **Fix** by reading the total for all campaigns before and after, then testing the brand exclusion.
+- [ ] **7.6 New customer settings match the business.** **Fault** is a made up extra value for a new customer, which inflates the return, or customer lists too old to tell new from returning. **Fix** the value from real repeat purchase data, or turn the setting off.
+- [ ] **7.7 Price and stock agree with the site.** Compare ten best sellers in the feed with their live pages. **Fault** is any difference in price, sale price, currency or stock. **Fix** the feed's update time first and then the source data.
+- [ ] **7.8 Product data is complete.** Run `python scripts/check_feed.py` in `performance-max-campaigns`. **Fault** is titles without the words buyers use, missing identifiers or missing product type. **Fix** the products with the most spend first.
+- [ ] **7.9 Products that never show were counted.** **Fault** is a large part of the catalogue with no impressions, or one product taking most of the spend. **Fix** by moving them to a separate group with its own budget and seeing which come to life.
+- [ ] **7.10 Shopping and Performance Max do not collide.** **Fault** is the same products in both with nobody knowing which should win. **Fix** by giving each its own products, using a label in the feed.
+- [ ] **7.11 The listing groups are right.** Open them to the last level. **Fault** is a best seller excluded, a discontinued line included, or everything resting on "all products". **Fix** the exclusions first.
 
 ## 8. Account hygiene
 
-| # | Check |
-|---|---|
-| 8.1 | Auto applied recommendations are off, or each one left on was chosen |
-| 8.2 | Change history shows who changed what, with no unexplained edits |
-| 8.3 | User access is current and former staff or agencies are removed |
-
-Platform settings move often. This list reflects the account screens as of December 2026. Confirm a setting in Google's own help pages before telling anyone it is wrong.
+- [ ] **8.1 Automatic changes were chosen.** Open the auto apply settings. **Fault** is any type switched on that nobody chose, above all those that add keywords, change match types or raise budgets. **Fix** by turning them off, then read the change history for what they already did.
+- [ ] **8.2 Changes are explained.** Read the change history by user. **Fault** is a jump in results on the date of an edit nobody remembers. **Fix** by listing the edit with its date beside the result and asking.
+- [ ] **8.3 Access is current.** **Fault** is former staff, a former agency or a shared login still listed. **Fix** by asking the owner to remove them. This skill never touches access.
+- [ ] **8.4 Payment is safe.** **Fault** is a card about to expire, a failed payment, or a single payment method on an account the business depends on. **Fix** by asking the owner to add a backup. Never ask for card details.
+- [ ] **8.5 Links are complete.** Analytics, Merchant Center, YouTube and Search Console where used. **Fault** is a link to an old property, or none. **Fix** by linking the current one, then check that no new import became primary.
+- [ ] **8.6 Exclusions exist.** Read placement exclusions, content suitability and IP exclusions. **Fault** is display or video spend on phone games and children's channels that do not fit, or the business's own staff clicking. **Fix** with an account level exclusion list taken from the placement report.
+- [ ] **8.7 The business owns its account.** **Fault** is an account that only the agency can administer, or one held inside an agency's payment profile. **Fix** by asking for an administrator login in the business's own name. Say it early, because it takes longest to sort out.
