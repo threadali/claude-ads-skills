@@ -6,7 +6,7 @@ Claude ads skills for Claude Code that find the wasted spend in a Google Ads or 
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-orange.svg)](#install-in-60-seconds)
 [![Skills 30](https://img.shields.io/badge/skills-30-brightgreen.svg)](#the-30-paid-ads-skills)
 [![Agents 8](https://img.shields.io/badge/agents-8-brightgreen.svg)](#the-paid-ads-agent-team)
-[![Scripts 29](https://img.shields.io/badge/scripts-29-brightgreen.svg)](#the-twenty-nine-scripts)
+[![Scripts 33](https://img.shields.io/badge/scripts-33-brightgreen.svg)](#the-thirty-three-scripts)
 
 **Who it is for.** Business owners who pay for ads, in house marketers, PPC freelancers and agencies who want Claude to work on Google Ads and Facebook Ads the way a careful media buyer does.
 
@@ -51,7 +51,7 @@ cp -r claude-ads-skills/skills/* ~/.claude/skills/
 cp claude-ads-skills/agents/*.md ~/.claude/agents/
 ```
 
-Twenty three skills ship small Python scripts. They need Python 3 and nothing else.
+Twenty seven skills ship small Python scripts. They need Python 3 and nothing else.
 
 <details>
 <summary>Update or remove</summary>
@@ -136,9 +136,9 @@ flowchart LR
 | `youtube-ads` | Plan YouTube and Demand Gen campaigns and agree how video will be measured |
 | `tiktok-ads` | Check that TikTok fits the product and the creative supply, then size the structure |
 
-## The twenty nine scripts
+## The thirty three scripts
 
-Sums and file reading are done by code, so a number in an answer is never a guess. Each script is plain Python with no installs and prints a table you can paste into a report. Twenty five run on a sample file that ships with the skill. The other four, `ads_math.py`, `true_margin.py`, `forecast.py` and `plan_month.py`, take your numbers on the command line.
+Sums and file reading are done by code, so a number in an answer is never a guess. Each script is plain Python with no installs and prints a table you can paste into a report. Twenty nine run on a sample file that ships with the skill. The other four, `ads_math.py`, `true_margin.py`, `forecast.py` and `plan_month.py`, take your numbers on the command line.
 
 | Skill | Script | What it prints |
 |---|---|---|
@@ -171,6 +171,10 @@ Sums and file reading are done by code, so a number in an answer is never a gues
 | `ppc-keyword-research` | `check_keywords.py` | Faults in a keyword list, and negatives that would block your own keywords |
 | `campaign-launch-check` | `compare_build.py` | Every difference between the plan you approved and the campaign that was built |
 | `retargeting-audiences` | `size_lists.py` | What each retargeting list can sensibly spend in a week |
+| `competitor-ad-research` | `read_ad_log.py` | Competitors side by side, the angles nobody uses, and the ideas that have run longest |
+| `linkedin-ads` | `lead_quality.py` | Cost per lead, per qualified lead and per customer, with a range while leads are undecided |
+| `local-services-ads` | `read_leads.py` | Cost per booked job, by job type and area, and the hours in which calls are missed |
+| `youtube-ads` | `region_lift.py` | Whether a region with video ads sold more than quiet weeks and chance explain |
 
 ## The paid ads agent team
 
