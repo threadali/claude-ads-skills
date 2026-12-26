@@ -30,9 +30,9 @@ Checks with evidence, 61 of 75. Checks passed, 49 of 61. The two figures are kep
 
 - **1.3 One order is counted by two primary actions**
   - The list shows "Purchase" from the website tag and "GA4 purchase" from Google Analytics, both primary and both set to every.
-  - Seen in the conversion actions export, rows 1 and 2. They report 50 and 46 purchases for the same month.
+  - Seen in the conversion actions export, rows 1 and 2. They report 61 and 35 purchases, and the second one first recorded on 14 November.
   - It touches all 3,164.55 of the spend.
-  - The shop looks about twice as profitable as it is, and bidding pays for sales that did not happen.
+  - From that day each order counts twice. The shop looks better than it is, and bidding pays for sales that did not happen.
 - **1.13 Google reports more sales than the shop made**
   - Google Ads shows 96 purchases. The store took 82 paid orders from every source.
   - This is the proof for 1.3 and has no spend of its own.
