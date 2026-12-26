@@ -4,6 +4,10 @@ Standard library only. Reads a plain text draft and prints Markdown.
 
     python check_rsa.py draft.txt
     python check_rsa.py draft.txt --keyword "standing desk"
+    python check_rsa.py draft.txt --facts page-facts.txt
+
+The facts file is plain text with what the business or its landing page states. Any number in
+the ad that is not in it is listed, because an unproven number is the costliest mistake in an ad.
 
 Draft format, one item per line under each label:
 
@@ -58,10 +62,20 @@ def parse(path):
     return items
 
 
+def numbers_in(text):
+    """Every number as plain digits, so 2,100 and 2100 are the same and 4.80 equals 4.8."""
+    found = set()
+    for raw in re.findall(r"\d+(?:[.,]\d+)*", text):
+        plain = re.sub(r",(?=\d{3}(?:\D|$))", "", raw)
+        found.add(plain.rstrip("0").rstrip(".") if "." in plain else plain)
+    return found
+
+
 def main():
     parser = argparse.ArgumentParser(description="Check a responsive search ad draft.")
     parser.add_argument("draft")
     parser.add_argument("--keyword", help="main keyword that some headlines should contain")
+    parser.add_argument("--facts", help="plain text file with the facts the business or page states")
     args = parser.parse_args()
 
     items = parse(args.draft)
@@ -123,6 +137,15 @@ def main():
             warnings.append(f"no headline contains '{args.keyword}'")
         elif heads and hits > len(heads) / 2:
             warnings.append(f"{hits} of {len(heads)} headlines contain '{args.keyword}'. Leave room for benefits, proof and offers")
+
+    if args.facts:
+        with open(args.facts, encoding=encoding_of(args.facts)) as handle:
+            known = numbers_in(handle.read())
+        for kind in ("headlines", "descriptions"):
+            for n, (text, _) in enumerate(items[kind], 1):
+                loose = sorted(numbers_in(text) - known)
+                if loose:
+                    warnings.append(f"{kind[:-1]} {n} has {', '.join(loose)}, which is not in the facts file: {text}")
 
     print("## Result\n")
     if errors:
