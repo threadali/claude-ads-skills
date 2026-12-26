@@ -219,7 +219,7 @@ A made up desk shop supplied two lines from its reviews, "my back stopped aching
 **What the script could not see.** The review "my back stopped aching by week two" is real and still stays out of the ad, since it promises a health result. "The line we hear most" passed every check and is a claim about how often people say it. It went on the list for the owner, with the 12 seconds, the 120 kg, the 10 year warranty, the 30 day trial and leave to use the quote.
 
 ## Illustration
-What naming a moment does. Snickers has long run ads on the idea that you are not yourself when you are hungry. The line says nothing about chocolate, peanuts or quality. It names a state everyone has met in themselves and their friends, and the bar is the way out. A line such as "delicious peanut bar with premium chocolate" is true and could belong to anyone. For a small shop the same move is to name the moment its buyer knows, and then to say plainly what the thing is, since nobody knows the shop yet.
+What naming a moment does. Picture an invented snack bar whose ad opens with "It is four o'clock and you have just been rude to the printer". The line says nothing about chocolate, peanuts or quality. It names a state everyone has met in themselves and their friends, and the bar is the way out. A line such as "delicious peanut bar with premium chocolate" could be true and could belong to anyone. For a small shop the same move is to name the moment its buyer knows, and then to say plainly what the thing is, since nobody knows the shop yet. The bar and its line are made up to show the reasoning.
 
 ## Check before you send
 - Angles were offered first, or the ones chosen are named with the reason.

@@ -214,7 +214,7 @@ So the winner is moved to the main campaign and its budget is not doubled, becau
 The back pain film also needs its words read before it gets more money. Its name alone suggests a claim that `meta-ad-copy` would question.
 
 ## Illustration
-Why ideas come before details. Old Spice was long known as an older man's scent. Its campaign The Man Your Man Could Smell Like spoke to the women who often buy the shower gel, in one absurd unbroken scene. That is a change of listener, message and form at once. No test of button colours on the old ads could have led there. Small tests make a known idea better. Only a different idea finds a different result.
+Why ideas come before details. Picture an invented shaving soap, Harrow & Pine, that has always advertised to older men with a photo of the tin. A new film speaks instead to the people who buy it for them as a present, in one absurd unbroken scene. That is a change of listener, message and form at once. No test of button colours on the old ads could have led there. Small tests make a known idea better. Only a different idea finds a different result. The brand is made up to show the reasoning.
 
 ## Check before you send
 - The fair spend sum is shown with the target cost it came from.

@@ -161,7 +161,7 @@ None of the three needed an appeal. The pre check left behind was three lines.
 **A case where an appeal is right.** The same shop's ad for a "shooting board", a woodworking tool, is refused under a policy on weapons. Nothing in the ad or on the page is a weapon. The draft says "The ad was disapproved under [policy name as shown]. A shooting board is a wooden jig that guides a hand plane, as the page shows. Nothing sold on the page is a weapon. Please review it again." The headline also gets the words for woodworking, because buyers gain from it too.
 
 ## Illustration
-Why the same product can pass in one ad and fail in another. Dyson sells a vacuum cleaner. An ad which says that it picks up pet hair describes the product and can be shown on camera. An ad which said that it cures your allergy would speak about a person's health and promise a result. The product is the same, and the claim decides which questions a reviewer asks. The two lines are invented to show the reasoning and are not Dyson's.
+Why the same product can pass in one ad and fail in another. Picture an invented firm, Vellaby, that sells a vacuum cleaner. An ad which says that it picks up pet hair describes the product and can be shown on camera. An ad which said that it cures your allergy would speak about a person's health and promise a result. The product is the same, and the claim decides which questions a reviewer asks. The firm and both lines are made up to show the reasoning.
 
 ## Check before you send
 - The policy name is quoted as the platform worded it, and the current policy page was read or the diagnosis is marked to confirm.

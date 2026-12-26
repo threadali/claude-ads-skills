@@ -211,7 +211,7 @@ The script added that the page must convert 0.95% of clicks at the cheapest clic
 | 3 Create demand | Short video of the desk rising, on Meta | Set after phase 2 | Brand searches and all orders up against the months before | Decided with the budget |
 
 ## Illustration
-Why existing demand comes first. When a pipe bursts, people search for a plumber, so a plumber starts with search. When Dyson brought out a bladeless fan, few people could search for a thing they had never seen. It had to be shown first, and searches for it could follow. The same firm sells vacuum cleaners, which people search for every day. One company, two products, two different first channels. This is reasoning from what the products are and claims nothing about Dyson's real media plans.
+Why existing demand comes first. When a pipe bursts, people search for a plumber, so a plumber starts with search. Picture an invented firm that brings out a roof gutter which empties itself. Few people could search for a thing they had never seen. It has to be shown first, and searches for it can follow. The same firm sells ordinary gutters, which people search for every day. One company, two products, two different first channels. The firm is made up to show the reasoning.
 
 ## Check before you send
 - The number of channels fits inside the conversions the budget can buy.

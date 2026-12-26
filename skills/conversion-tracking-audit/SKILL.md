@@ -211,7 +211,7 @@ The fix is a draft. Set the imported purchase action to secondary, which will ma
 Google Ads was at 77% before the change. That is not a fault that was proven, and the report says so. It is high for one channel, so brand searches are the next thing to read, in `google-ads-audit`.
 
 ## Illustration
-Why two honest platforms can both claim one order. Picture someone who sees a Nike ad on Instagram, taps it, leaves, searches for "nike pegasus" on Google the next day, clicks the ad there and buys. Meta can count the sale because its ad was clicked a day earlier. Google can count it because its ad was clicked just before. Nike sold one pair. No tag is broken, and adding the two reports would invent a second pair. The path is made up and only the brand and its shoe are real.
+Why two honest platforms can both claim one order. Picture an invented shoe brand, Fennivar, with a running shoe called the Fennivar Swift. Someone sees its ad on Instagram, taps it, leaves, searches for "fennivar swift" on Google the next day, clicks the ad there and buys. Meta can count the sale because its ad was clicked a day earlier. Google can count it because its ad was clicked just before. The shop sold one pair. No tag is broken, and adding the two reports would invent a second pair. The brand and the path are made up to show the reasoning.
 
 ## Check before you send
 - The side by side uses the same dates and time zone, with each platform's attribution setting beside its number.

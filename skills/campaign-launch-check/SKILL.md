@@ -160,7 +160,7 @@ The rows that decided it.
 **Verdict. No go.** Two critical checks fail. The daily budget is ten times the plan, and the location setting would show ads to people outside the United Kingdom who are only interested in it. Fix both and switch the Display Network off, then send one test order from a phone, and the verdict becomes Go.
 
 ## Illustration
-Why the end date is a check of its own. Lego sells Advent calendars that count down to Christmas. An ad for one that still runs on 27 December pays for clicks on something almost nobody wants. Nothing in the account is broken and no number warns you in advance. Only a date set before launch prevents it. This shows the reasoning and says nothing about Lego's own campaigns.
+Why the end date is a check of its own. Picture an invented shop that sells Advent calendars, which count down to Christmas. An ad for one that still runs on 27 December pays for clicks on something almost nobody wants. Nothing in the account is broken and no number warns you in advance. Only a date set before launch prevents it. The shop is made up to show the reasoning.
 
 ## Check before you send
 - The build was compared with the approved plan, line by line for budget, places and conversion.

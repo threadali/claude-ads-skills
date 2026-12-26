@@ -165,7 +165,7 @@ Spending it all would show each person the ads about 2.3 times as often.
 The 60 join the product viewers.
 
 ## Illustration
-Why buyers come out first. Someone who has just bought a Dyson vacuum cleaner does not need to see ads for the same machine for the next month. The money is wasted and the ad is a small annoyance from a company they have just paid. A filter or an attachment, much later, may be useful to them. This shows the reasoning and says nothing about Dyson's own ads.
+Why buyers come out first. Someone who bought a vacuum cleaner yesterday does not need to see ads for the same machine for the next month. The money is wasted and the ad is a small annoyance from a company they have just paid. A filter or an attachment, much later, may be useful to them. The buyer is made up to show the reasoning.
 
 ## Check before you send
 - Exclusions are listed before any list is built, and each was tested or is marked not checked.

@@ -236,7 +236,7 @@ The script reads the new plan, saved as `assets/sample-plan-final.csv`, at 46.0 
 | Delivery to a second country is ready with its own prices | A campaign for that country |
 
 ## Illustration
-Why the ad does the targeting. Airbnb has guests who want a place to stay and hosts who want to earn from a room. A film of a cabin by a lake draws the first. A line about what a spare room could earn draws the second. Nobody needs an interest list to tell them apart, because each ignores the other's ad. They do need separate campaigns, since a booking and a new listing are different events on different pages. Two films for two kinds of guest belong in one ad set. This shows the reasoning and says nothing about how Airbnb really runs its ads.
+Why the ad does the targeting. Picture an invented site for holiday cottages. It has guests who want a place to stay and owners who want to earn from a room. A film of a cabin by a lake draws the first. A line about what a spare room could earn draws the second. Nobody needs an interest list to tell them apart, because each ignores the other's ad. They do need separate campaigns, since a booking and a new listing are different events on different pages. Two films for two kinds of guest belong in one ad set. The site is made up to show the reasoning.
 
 ## Check before you send
 - The learning sum is shown and the number of ad sets fits inside it.

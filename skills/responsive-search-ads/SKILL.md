@@ -191,7 +191,7 @@ OK, no limit is broken
 Nobody at the shop had ever said 20 minutes. The line went to the owner as a claim to confirm, with "Tools And Guide In The Box" ready as its replacement if that is true. An earlier version also had a line that promised standing by Friday. It passed every count and was dropped in step 4, since free delivery takes 3 days and an order on Thursday could not keep it.
 
 ## Illustration
-What a specific line does. In its early years FedEx advertised with the words "When it absolutely, positively has to be there overnight". It names the moment, the worry and the result, and says nothing about being a leading provider of anything. A search ad has less room and the same job. "Fast Reliable Delivery" could belong to anyone. "Collected By 6, There By 9" belongs to whoever can really do it. The second pair is made up for the example.
+What a specific line does. Picture an invented courier for small firms. "Fast Reliable Delivery" could belong to anyone. "Collected By 6, There By 9" names the moment, the worry and the result, and it belongs to whoever can really do it. A search ad has little room, so every word that could sit in a rival's ad is a word lost. The courier and both lines are made up to show the reasoning.
 
 ## Check before you send
 - The script ran on the final draft and reported no broken limit.

@@ -193,7 +193,7 @@ The plan was one Demand Gen campaign on YouTube and Shorts only, in the north we
 **What was written.** The region sold about 11 orders more than expected, and chance alone could do that. So sales are not shown either way. It would have taken about 107 orders to stand out. It would be easy to write that YouTube brought orders at 141 each, and it would not be honest. The other two layers decide, by the line agreed before launch, and the next test runs for eight weeks if they pass.
 
 ## Illustration
-Why the brand has to be in the opening. Dyson can show its vacuum cleaner in the first second and most viewers know whose it is, even if they skip. A new maker with the same film and its name at the end has paid to advertise vacuum cleaners in general. The less known the brand, the sooner the name has to be seen or heard. This shows the reasoning and says nothing about Dyson's own films.
+Why the brand has to be in the opening. Picture two invented makers of vacuum cleaners. The famous one can show its machine in the first second and most viewers know whose it is, even if they skip. A new maker with the same film and its name at the end has paid to advertise vacuum cleaners in general. The less known the brand, the sooner the name has to be seen or heard. Both makers are made up to show the reasoning.
 
 ## Check before you send
 - The goal and the pass condition are stated before any setting.

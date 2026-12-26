@@ -165,7 +165,7 @@ The angle table had nobody on the problem, the result, a comparison or an object
 - **Not shown.** Spend, reach and results. The other libraries were not opened.
 
 ## Illustration
-Why the angle outlives the ad. For years Snickers has built adverts on one idea, that you are not yourself when you are hungry. The people and the jokes changed and the idea stayed. Someone who copied one film would have a joke that belongs to Snickers. Someone who read the angle would see a problem told as comedy, with the product as the cure, and could ask what their own buyers turn into without the product. This shows the reasoning and is no claim about results.
+Why the angle outlives the ad. Picture an invented snack bar, Nibbet, whose adverts have rested on one idea for years. Hunger makes sensible people do silly things. The people and the jokes change and the idea stays. Someone who copied one film would have a joke that belongs to Nibbet. Someone who read the angle would see a problem told as comedy, with the product as the cure, and could ask what their own buyers get wrong without the product. The bar is made up to show the reasoning.
 
 ## Check before you send
 - Every fact has the date, country and library it was seen in.

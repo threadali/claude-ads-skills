@@ -166,7 +166,7 @@ The budget of 15 comes from the sum. The shop's analytics showed 1,000 organic v
 The answer leads with tracking. With no working conversion goal, the week's result is unknown and not bad, and nothing is paused for its results. The money already spent cannot be judged afterwards, because the orders it may have brought were never linked to a click. The shop can still look for orders in that week whose first visit came from Bing.
 
 ## Illustration
-Why an unchanged import misreads its audience. Lego sells sets to children's families and to adults who collect. Suppose its Google account had learned over years which hours, devices and words bring each group. Those lessons belong to the people who search on Google. Copied across on a Monday, the same bids and cuts would apply to other people on other machines, with nothing here to support them. The words and pages are worth copying. What was learned about people has to be learned again. This shows the reasoning and says nothing about how Lego runs its ads.
+Why an unchanged import misreads its audience. Picture an invented maker of building sets that sells to children's families and to adults who collect. Suppose its Google account had learned over years which hours, devices and words bring each group. Those lessons belong to the people who search on Google. Copied across on a Monday, the same bids and cuts would apply to other people on other machines, with nothing here to support them. The words and pages are worth copying. What was learned about people has to be learned again. The maker is made up to show the reasoning.
 
 ## Check before you send
 - The answer says whether Google Search already meets its target, or marks that as not checked.

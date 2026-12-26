@@ -160,7 +160,7 @@ How the answer reads it. The account as a whole is on pace, which hides two camp
 Nothing needs to change. Raising budgets now to catch up would have used the money the sale days need.
 
 ## Illustration
-Why the weekday pattern matters. Someone who sells Snickers bars to offices and someone who books Airbnb stays do not sell on the same days. The first is quiet at the weekend, and the second may be busiest when people sit down on a Sunday to plan. One even daily budget would be wrong for both, in opposite ways. This shows the reasoning and says nothing about how either company spends.
+Why the weekday pattern matters. Picture two invented firms. One sells snack boxes to offices and the other rents out holiday cottages. The first is quiet at the weekend, and the second may be busiest when people sit down on a Sunday to plan. One even daily budget would be wrong for both, in opposite ways. Your own export by weekday says which kind you are.
 
 ## Check before you send
 - The pacing figures came from the scripts or from code.

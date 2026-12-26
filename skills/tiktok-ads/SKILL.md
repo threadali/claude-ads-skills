@@ -192,7 +192,7 @@ The owner chose the second. These are the four openings on the same body, a desk
 The comment in the fourth has to be a real one from the shop's own page, with the name covered. Until there is one, that video waits.
 
 ## Illustration
-Why the product in use beats a film about the brand. Blendtec became known online with short films in which its founder put odd things into a blender. Nobody needed a slogan to understand what the machine could do. The thing being sold did something worth watching, and the viewer stayed to see how it ended. Ask the same of your product. What could it do in five seconds that somebody would show to a friend? If the answer is nothing, that is worth knowing before the budget is spent. This shows the reasoning and is no claim about results on TikTok.
+Why the product in use beats a film about the brand. Picture an invented firm, Tarn Boots, whose founder walks into a different river in each short film and comes out with a dry sock. Nobody needs a slogan to understand what the boot can do. The thing being sold does something worth watching, and the viewer stays to see how it ends. Ask the same of your product. What could it do in five seconds that somebody would show to a friend? If the answer is nothing, that is worth knowing before the budget is spent. The firm is made up to show the reasoning.
 
 ## Check before you send
 - The fit check answers all three questions, and a no on creative supply stops the plan.

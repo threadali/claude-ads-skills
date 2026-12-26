@@ -204,7 +204,7 @@ The feed is clean and Performance Max shows 41 sales at a return of 5.67. The ow
 The answer reads it like this. Most of the 41 were already coming, 18 of them from people searching the shop's own name. By the platform's count the extra spend just about pays. By the shop's own count there are 4 more orders for 1,780, at 445 each against a profit of 211.50. So the budget is not doubled. The brand exclusion goes in, the brand campaign gets its budget back, and the same table is made again after four clean weeks.
 
 ## Illustration
-Why a title starts with what the buyer types. Someone who wants a certain running shoe types nike pegasus and a size, so for Nike's own name the brand and the model come first. Someone who wants a plain white vase types white ceramic vase. A shop that leads with its own unknown brand name there hides the only words that match. The same rule gives two opposite title orders.
+Why a title starts with what the buyer types. Picture an invented running shoe that many people know, the Fennivar Swift. Someone who wants it types fennivar swift and a size, so for that shoe the brand and the model come first. Someone who wants a plain white vase types white ceramic vase. A shop that leads with its own unknown brand name there hides the only words that match. The same rule gives two opposite title orders. The shoe is made up to show the reasoning.
 
 ## Check before you send
 - The readiness verdict comes first and says not yet when conversions are too few or tracking is unproven.

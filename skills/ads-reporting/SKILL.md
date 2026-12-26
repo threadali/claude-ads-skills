@@ -156,7 +156,7 @@ A complete report for a made up desk shop is in `references/example-report.md`. 
 How the report uses each note. The first opens the report. The third is why the report calls the blocked searches the likeliest reason and not the proven one, and why it tells the owner that December will show whether the gain holds. The fourth becomes the line under the platform table. The report ends with two decisions that each carry a recommended answer.
 
 ## Illustration
-Why platforms cannot be added. Someone sees an ad for Nike running shoes on Instagram on Monday, searches for them on Google on Wednesday, clicks an ad there and buys one pair. Both platforms may report a purchase by their own rules, and the shop sold one pair. Adding the reports gives two. This shows the reasoning and says nothing about Nike's own reporting.
+Why platforms cannot be added. Someone sees an ad for a pair of running shoes on Instagram on Monday, searches for them on Google on Wednesday, clicks an ad there and buys one pair. Both platforms may report a purchase by their own rules, and the shop sold one pair. Adding the reports gives two. The shop is made up to show the reasoning.
 
 ## Check before you send
 - The first paragraph says whether the target was met, by how much and why.

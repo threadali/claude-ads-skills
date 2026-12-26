@@ -161,7 +161,7 @@ An earlier draft of the same sheet is the sample file. The script printed these 
 The sheet says what is proven and what is not. The purchase rows were seen in a test, the add to cart row was seen only in the preview, and the phone call row is open. The answer lists that open item at the end with who will make the test call.
 
 ## Illustration
-Why the moment of success has to be chosen with care. On Spotify a person can open the sign up page, create a free account, start a trial of the paid plan and later pay. Those are four moments and only the last brings money. A business built like that could count the free account, get plenty of cheap conversions and teach bidding to find people who never pay. It would record all four, let bidding use the deepest one that happens often enough, and compare the paying share each month. The steps are common to such services, and nothing here describes Spotify's own set up.
+Why the moment of success has to be chosen with care. Picture an invented music app. A person can open the sign up page, create a free account, start a trial of the paid plan and later pay. Those are four moments and only the last brings money. The app could count the free account, get plenty of cheap conversions and teach bidding to find people who never pay. It would do better to record all four, let bidding use the deepest one that happens often enough, and compare the paying share each month. The app is made up to show the reasoning.
 
 ## Check before you send
 - Every real outcome has one row and one primary action per platform, never two.

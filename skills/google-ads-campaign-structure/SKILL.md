@@ -245,7 +245,7 @@ OK, no problem found
 **Left out, and why.** Mats have no page, and a mat cannot carry a cost of 126.90 per sale. They are sold in the basket instead, until the owner gives their own margin. The 3,000 and the margin were given by the owner, the 126.90 was worked out, and the 30 a month floor is a working rule.
 
 ## Illustration
-Why value and not product name decides a split. IKEA sells both kitchens and tea lights. A person planning a kitchen may book a planning talk and spend a great deal weeks later. A person buying tea lights spends little, today. One campaign with one target would either overpay for candles or never bid enough for kitchens, so they need separate campaigns with separate conversions. Two sofas with much the same margin would need only two ad groups. This shows the reasoning and says nothing about how IKEA really runs its ads.
+Why value and not product name decides a split. Picture an invented home store that sells both kitchens and candles. A person planning a kitchen may book a planning talk and spend a great deal weeks later. A person buying candles spends little, today. One campaign with one target would either overpay for candles or never bid enough for kitchens, so they need separate campaigns with separate conversions. Two sofas with much the same margin would need only two ad groups. The store is made up to show the reasoning.
 
 ## Check before you send
 - The conversion budget sum is shown, and the number of campaigns fits inside it.

@@ -191,7 +191,7 @@ And two lines from the table of missed calls.
 - Before any change to the bid, read the pages on credits and ranking again.
 
 ## Illustration
-Why the phone comes before the bid. Domino's grew known for bringing a pizza to your door quickly. Imagine a branch that pays for more orders on a Friday night while nobody picks up. Each extra call costs money and turns into a bad memory. A plumber with an unanswered phone buys the same thing. This shows the reasoning and says nothing about how Domino's advertises.
+Why the phone comes before the bid. Picture an invented pizza shop that pays for more orders on a Friday night while nobody picks up. Each extra call costs money and turns into a bad memory. A plumber with an unanswered phone buys the same thing. The shop is made up to show the reasoning.
 
 ## Check before you send
 - Eligibility, status and who answers leads are stated at the top.

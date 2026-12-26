@@ -187,7 +187,7 @@ Also to fix: P4, R1, R2, C1, C4.
 **In words for the owner.** Do not raise the budget yet. The 6.2 is counted on purchases that were partly recorded twice. The second action holds 35 of the 96, so the platform's own figure without them would be nearer 3.9, and even that has not been checked against the store. Remove the double count through `conversion-tracking-audit`, let 30 days of clean data build up, then run this audit again. The budget stays where it is until then.
 
 ## Illustration
-Why P4 can turn a verdict. Think of a brand as well known as Adidas. People type its name into Google every day, with or without an ad. A campaign on that name would show cheap sales and a huge return, and doubling its budget would buy very little, since the number of people who type the name stays the same. The same account's ads on "running shoes for flat feet" would look dear and be the only part that can grow. Average the two and the account looks ready to scale for the wrong reason. The searches are examples and nothing is claimed about Adidas's own ads.
+Why P4 can turn a verdict. Picture Marloway, an invented shoe maker that everyone in its country knows. People type its name into Google every day, with or without an ad. A campaign on that name would show cheap sales and a huge return, and doubling its budget would buy very little, since the number of people who type the name stays the same. The same account's ads on "running shoes for flat feet" would look dear and be the only part that can grow. Average the two and the account looks ready to scale for the wrong reason. The firm and the searches are made up to show the reasoning.
 
 ## Check before you send
 - The frame is written out and every missing item is named.

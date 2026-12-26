@@ -221,7 +221,7 @@ Under **left alone** the answer explained the frame. "Standing desk frame only" 
 The report also said that only 55% of clicks had a visible search term, so the list covers a little over half of what the campaign paid for.
 
 ## Illustration
-Why the whole search has to be read. Someone who types "lego instructions" most likely owns the set and wants the booklet, which Lego offers free on its site. Someone who types "lego technic crane instructions included" is reading a product description and may be about to buy. A toy shop that blocks the word instructions in broad match loses the second person to be rid of the first. "Free instructions" and "instructions pdf" as phrases do the job. The searches are made up for the example and no volume is claimed.
+Why the whole search has to be read. Picture an invented brand of building sets called Plinkor. Someone who types "plinkor instructions" most likely owns the set and has lost the booklet. Someone who types "plinkor crane set instructions included" is reading a product description and may be about to buy. A toy shop that blocks the word instructions in broad match loses the second person to be rid of the first. "Free instructions" and "instructions pdf" as phrases do the job. The brand and the searches are made up to show the reasoning.
 
 ## Check before you send
 - Every figure came from the script or from code run on the export.

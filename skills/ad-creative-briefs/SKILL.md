@@ -208,7 +208,7 @@ The long line moved to the middle, where there are six seconds for it. The trial
 The other two briefs changed the buyer and the format as well as the angle, so the three are concepts and not rewordings.
 
 ## Illustration
-Why one demonstration can carry years of ads. Blendtec, a maker of blenders, became widely known for its Will It Blend films, in which a man in a lab coat puts things into a blender that do not belong there. The single message is that this blender is strong. Nobody has to say it, since everybody sees it. The setting is plain and the idea can be repeated with a new object each time. The question for any product is the same. What could people watch it do that would settle the argument?
+Why one demonstration can carry years of ads. Picture an invented firm, Tarn Boots, that sells one waterproof boot. Every film is the same. Somebody in an office suit stands in a new body of water, a fountain, a river, a flooded cellar, then takes the boot off and shows a dry sock. The single message is that this boot keeps water out. Nobody has to say it, since everybody sees it. The setting is plain and the idea can be repeated with a new place each time. The question for any product is the same. What could people watch it do that would settle the argument? The firm is made up to show the reasoning.
 
 ## Check before you send
 - Concepts were offered as one line options first, and full briefs exist only for the chosen ones.

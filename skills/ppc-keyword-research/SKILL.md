@@ -177,7 +177,7 @@ The first draft of this list went through the script, with the files in `assets/
 The twin, the single word and the keyword with no source were removed, and the last one took its made up volume with it. The two L shaped lines stay as they are, because the answer to them is a page and not a keyword.
 
 ## Illustration
-Why the results page outranks the word. Someone who types Dyson may want to buy a vacuum cleaner, find a filter, register a warranty or read about the company. Someone who types Dyson V8 filter wants one part. The first has far more searches and the second is far easier to serve. A shop that sells parts would start with the second. This shows the reasoning, and Dyson's name in the ad text would still need the platform's trademark rules read first.
+Why the results page outranks the word. Picture an invented vacuum cleaner brand, Vellaby, and its model K4. Someone who types vellaby may want to buy a vacuum cleaner, find a filter, register a warranty or read about the company. Someone who types vellaby k4 filter wants one part. The first has far more searches and the second is far easier to serve. A shop that sells parts would start with the second, and would read the platform's trademark rules before it put the name in an ad. The brand is made up to show the reasoning.
 
 ## Check before you send
 - Every keyword has a tier, a match type, a landing page and a data source.

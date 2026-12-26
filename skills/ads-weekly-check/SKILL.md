@@ -182,7 +182,7 @@ How the six questions read it. Spend did not move and traffic did not change, so
 The answer in one line. **Check tracking first.** Counted conversions fell 32% in the week a consent banner went live while store orders held, so no budget, bid or status change is made until one test order has been traced end to end. The work is handed to `conversion-tracking-audit`.
 
 ## Illustration
-Why the calendar comes before the account. A shop that sells Lego sets will see sales climb toward December and fall in January. Set beside the eight weeks before it, a normal January looks like a disaster and a normal December looks like genius. The fair comparison is the same weeks a year earlier. This shows the reasoning and says nothing about Lego's own ads or sales.
+Why the calendar comes before the account. Picture an invented toy shop. Its sales climb toward December and fall in January. Set beside the eight weeks before it, a normal January looks like a disaster and a normal December looks like genius. The fair comparison is the same weeks a year earlier. The shop is made up to show the reasoning.
 
 ## Check before you send
 - The answer opens with exactly one of the four calls.

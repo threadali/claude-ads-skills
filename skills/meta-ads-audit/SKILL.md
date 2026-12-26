@@ -209,7 +209,7 @@ The top three fixes from the report, as drafts.
 The third row is fatigue and is named as fatigue, because one ad fell against its own past while the three others held their click rate. Reach stayed near 18,000 a week at level spend and frequency did not rise, so saturation was ruled out and said so. The doubled purchases do not explain the drop, because the double count was there in both the good week and the bad one.
 
 ## Illustration
-Why one account can need two of everything. Airbnb needs guests who book a stay and hosts who list a home. Those are two promises, two pages and two conversions. An account for a business like that, with one campaign optimising for a sign up that covers both, would teach delivery to find whichever is cheaper and the report would hide it. The audit question under checks 2.2 and 1.7 is the same for any two sided business. Which of the two did this result come from? The example uses only what Airbnb's public site offers and says nothing about its real ads.
+Why one account can need two of everything. Picture an invented site for holiday cottages. It needs guests who book a stay and owners who list a home. Those are two promises, two pages and two conversions. One campaign optimising for a sign up that covers both would teach delivery to find whichever is cheaper and the report would hide it. The audit question under checks 2.2 and 1.7 is the same for any two sided business. Which of the two did this result come from? The site is made up to show the reasoning.
 
 ## Check before you send
 - The signal was checked first, and the count was set beside the business's own records or marked not checked.

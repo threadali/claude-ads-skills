@@ -152,7 +152,7 @@ How the answer reads it. Two fixes cover most of the problem. In the Standing De
 What the answer treats with care. "adjustable desk" and "height adjustable table" brought 2 sales for 296.70 between them, so splitting them is a test and not a rescue. If their own ads do not bring the cost under target after a fair number of clicks, the next draft pauses them.
 
 ## Illustration
-Why relevance is about meaning and not repeated words. Someone who searches for a Dyson repair and someone who searches for a Dyson vacuum cleaner share a word and want different things. One ad for new vacuum cleaners would name Dyson in both cases and still answer only one of them. Two ad groups with two pages answer both. This shows the reasoning and says nothing about how Dyson runs its ads.
+Why relevance is about meaning and not repeated words. Picture an invented vacuum cleaner brand, Vellaby. Someone who searches for a Vellaby repair and someone who searches for a Vellaby vacuum cleaner share a word and want different things. One ad for new vacuum cleaners would name Vellaby in both cases and still answer only one of them. Two ad groups with two pages answer both. The brand is made up to show the reasoning.
 
 ## Check before you send
 - Every figure came from the script or from code run on the export.

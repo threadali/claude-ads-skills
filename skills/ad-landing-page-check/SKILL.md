@@ -183,7 +183,7 @@ So point 3 fails as well. The ad says from $349 and the only electric desk on th
 Point 10 failed on two fields nobody needs for a first reply, and point 11 failed on the phone number. Point 13 and the sending of the form were marked not checked, because no browser tool was connected. The change is measured by the conversion rate of ad clicks to this page over the next four weeks against the four weeks before, with the old page kept so it can be put back.
 
 ## Illustration
-Why the ad's own words beat a cleverer line. A person searches for a Billy bookcase and clicks an ad that says Billy bookcase. If the page opens with Storage that grows with you, they have to work out whether they are in the right place. If it opens with Billy bookcase, they already know. This shows the reasoning with an IKEA product most people know, and says nothing about IKEA's real pages.
+Why the ad's own words beat a cleverer line. Picture an invented furniture shop whose best known bookcase is called the Alder. A person searches for an Alder bookcase and clicks an ad that says Alder bookcase. If the page opens with Storage that grows with you, they have to work out whether they are in the right place. If it opens with Alder bookcase, they already know. The shop and the bookcase are made up to show the reasoning.
 
 ## Check before you send
 - All 15 points have a mark with evidence, and anything that needed a browser is marked not checked.
