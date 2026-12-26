@@ -12,7 +12,7 @@ Quality Score is Google's rating, from 1 to 10, of how a keyword's ads and landi
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
 - This file holds the order of work, the decisions and the answer format.
-- `references/part-checks.md` holds 40 checks grouped by the three parts, the fix methods with their way back, and a table for reading the parts together.
+- `references/part-checks.md` holds 40 checks grouped by the three parts, the fix methods with their way back, a table for reading the parts together, three drafts written out and a page brief.
 - `scripts/quality_score.py` finds where the cost sits.
 
 ## Rules that matter
@@ -149,7 +149,7 @@ A made up desk shop sent its keywords export. This is part of what the script pr
 
 How the answer reads it. Two fixes cover most of the problem. In the Standing Desks ad group, three keywords about adjustable desks and L shaped desks share ads written for electric standing desks, so the draft splits them into their own ad groups with their own ads. In the Frames ad group every keyword is below average on the landing page, and all three point at the desk category page, so the draft sends them to the frame product page. The keyword "standing desk" has a score of 6 with every part average, so nothing is changed there.
 
-What the answer leaves alone and why. "adjustable desk" and "height adjustable table" brought 2 sales for 296.70 between them, so splitting them is a test and not a rescue. If their own ads do not bring the cost under target after a fair number of clicks, the next draft pauses them.
+What the answer treats with care. "adjustable desk" and "height adjustable table" brought 2 sales for 296.70 between them, so splitting them is a test and not a rescue. If their own ads do not bring the cost under target after a fair number of clicks, the next draft pauses them.
 
 ## Illustration
 Why relevance is about meaning and not repeated words. Someone who searches for a Dyson repair and someone who searches for a Dyson vacuum cleaner share a word and want different things. One ad for new vacuum cleaners would name Dyson in both cases and still answer only one of them. Two ad groups with two pages answer both. This shows the reasoning and says nothing about how Dyson runs its ads.

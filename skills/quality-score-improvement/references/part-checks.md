@@ -106,3 +106,45 @@ Column names are the ones in use when this list was written in December 2026. Co
 - **Bidding more raises it.** Position is allowed for in the click rate part. Bid for results.
 - **A new account starts clean.** The page, the ads and the offer come along to the new one.
 - **The ad strength label is part of it.** That label rates variety inside one ad and is a different thing.
+
+## Three fixes written out
+The desk shop from the example in `SKILL.md` is made up, and so are its facts. The point is the shape of a draft that someone can approve.
+
+### Ad relevance, height adjustable table
+- **Found.** The keyword `height adjustable table` spent 91.00 with no sale. Its ad opens with "Electric Standing Desks". The word table is nowhere in it.
+- **First question.** Do people who say table want a desk? The search terms behind it decide. Dining and medical tables mean the wrong buyer, and the draft becomes a negative instead.
+- **Draft, if they want a desk.** A headline that says "Height Adjustable Tables For Work", and one with a true fact such as the height range from the product page. Same page, if it uses the word table somewhere a visitor sees.
+- **Expect** a better click rate on that keyword. Judge it by sales after about 100 more clicks.
+- **Undo** by pausing the new ad.
+
+### Expected click rate, adjustable desk
+- **Found.** The ad beside it on the results page gives a price and a delivery time. This one says "Quality You Can Trust".
+- **Draft.** Replace the slogan with the from price, the delivery time and the warranty, each copied from the page.
+- **Expect** more clicks from the same impressions, and perhaps a few less serious ones, so watch the conversion rate as well.
+- **Undo** by enabling the old ad, which stayed in the group.
+
+### Landing page experience, frames
+- **Found.** Three frame keywords spent 144.70 and land on the desk category, where the first frame is nineteen products down.
+- **Draft.** Final URL to the frame page for every ad in the group. No other change.
+- **Expect** a better conversion rate within a few weeks of clicks. The page part may follow later.
+- **Undo** with the former URL, noted in the draft.
+
+## A brief for a page that does not exist yet
+
+| Part | Write down |
+|---|---|
+| Theme | The keywords it serves and their cost last month |
+| Visitor | What they want and what they already know |
+| Headline | The theme in the searcher's words |
+| Facts | Price or how it is worked out, options, delivery, warranty, who makes it |
+| Doubts | The three questions asked most, with answers |
+| Action | One, and what happens after it |
+| Proof | What the owner can supply |
+| Count | The conversion to be recorded and how it will be tested |
+
+## A log that makes the next look easy
+
+| Date | Ad group or keyword | Part | Old value | New value | Score and cost per conversion that day | Look again on | Result |
+|---|---|---|---|---|---|---|---|
+
+Write the score down on the day, since the plain columns show only today's. When a fix lifted the score and not the sales, say so in the result column. That row stops the same work being done twice.
