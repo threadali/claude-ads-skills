@@ -29,7 +29,7 @@ Names, limits and automated campaign types change often here. Each check names t
 - [ ] **3.2 The event matches the volume.** **Fault** is bidding on purchases with three a week. **Fix** with an earlier step, called a proxy.
 - [ ] **3.3 Few ad groups, several videos in each.** **Fault** is one video per ad group across ten.
 - [ ] **3.4 Targeting is broad.** **Fault** is stacked interests. **Fix** by keeping country, language and any legal age.
-- [ ] **3.5 Placements were chosen.** **Fault** is other apps switched on by default and unread. **Fix** by starting with TikTok alone.
+- [ ] **3.5 Placements were chosen.** **Fault** is other apps switched on by default and unread. **Fix** by starting with TikTok alone. Choose it by hand before the ad group is created, since placements cannot be changed afterwards. That was read on TikTok's help pages on 26 December 2026.
 - [ ] **3.6 Automated campaigns were read through.** Which audience, which budget, which creative changes. **Fix** by writing down what each decides for you.
 - [ ] **3.7 Buyers are out** when the goal is new ones.
 - [ ] **3.8 A cost limit does not choke it.** **Fault** is a limit far under the real cost and hardly any spend. **Fix** by launching without one.

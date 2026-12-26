@@ -70,10 +70,10 @@ Take the target cost per sale from `ads-unit-economics`. Without a margin and a 
 The plan and the test come from `conversion-tracking-setup`.
 
 ### 4. Size the structure to the learning phase
-TikTok's guide is about 50 conversions for an ad group to settle, and it advises a budget that can reach that within a week, as read on its help pages in December 2026. Read it again before relying on it.
+TikTok's help page on the learning phase says that results usually steady after about 25 conversions or 7 days, as read on 26 December 2026. Older TikTok guides still say 50, so read the page again and use 50 when you want to be careful. The ad group's daily budget also has to be above USD 20, and a budget set on the campaign above USD 50, by its page on daily budgets.
 
 ```
-ad groups the money can teach = weekly budget / target cost / 50
+ad groups the money can teach = weekly budget / target cost / 25
 ```
 
 | Result | Plan |
@@ -122,7 +122,7 @@ Videos wear out quickly here. Set how many new videos arrive each week and who m
 | Everything new fails | Page, price or offer, or the first one was luck | Look there before filming more |
 
 ### 9. Edit gently
-Large changes to budget, bid or targeting can send an ad group back into learning. Change in small steps, about a fifth at a time, and batch the edits on one day. Adding a video is a smaller matter than changing the audience.
+Large changes to budget, bid or targeting can send an ad group back into learning, and so can a pause. Change in small steps and batch the edits on one day. About a fifth at a time is a starting value to adjust. Adding a video is a smaller matter than changing the audience.
 
 ### 10. Measure against the business's own records
 TikTok counts under its own click and view windows. Set its number beside store orders for the same dates, then beside the second source. Report TikTok in its own row, never added to Meta or Google.
@@ -173,7 +173,7 @@ A made up desk shop has 2,000 a month to try TikTok and a target cost per sale o
 |---|---|---|
 | Weekly budget | 2,000 x 12 / 52 | About 462 |
 | Sales a week at the target | 462 / 126.90 | About 3.6 |
-| Ad groups the budget can teach on purchases | 3.6 / 50 | About 0.07, far under a fifth |
+| Ad groups the budget can teach on purchases | 3.6 / 25 | About 0.15, under a fifth |
 
 **The answer. Not on purchases of the desk.** A desk at this price cannot feed the learning phase with this budget. Two ways were offered.
 
