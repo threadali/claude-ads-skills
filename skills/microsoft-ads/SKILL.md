@@ -65,9 +65,9 @@ Use Microsoft's import from Google Ads. Bring over the search campaigns that mee
 | Schedule | Choose when | Then |
 |---|---|---|
 | Once | You will manage Microsoft by hand. Recommended for most | Later changes in Google are carried over by hand |
-| On a schedule | Nobody will ever edit here and Google is the master | Set what may be overwritten. Budgets and bids should not be, if the tool offers that choice |
+| On a schedule | Nobody will ever edit here and Google is the master | Set what may be overwritten. Updates to budgets and bids are on by default and can be switched off in the import options |
 
-A scheduled import can overwrite changes made in Microsoft, so say which side is the master.
+A scheduled import can overwrite changes made in Microsoft, so say which side is the master. The import options here were read in Microsoft's documentation on 26 December 2026.
 
 ### 3. Fix what the import copied
 
@@ -75,11 +75,11 @@ A scheduled import can overwrite changes made in Microsoft, so say which side is
 |---|---|
 | Budgets | They arrive at Google's level. Scale them with the sum in the reference, then raise them if they are spent |
 | Bidding | Targets were learned on Google's data. Start without a target, and add one after Microsoft has its own conversions |
-| Conversions | Google's conversion actions do not come across as working tracking. Set up UET and conversion goals, then test |
-| Tracking links | Turn on auto tagging so the Microsoft click identifier is added. Change any tracking values that still say google |
+| Conversions | Goals are imported by default, but they record nothing without Microsoft's own UET tag on the site. Set up UET, check each goal, then test |
+| Tracking links | See that auto tagging is on, so the Microsoft click identifier is added. Creating a goal turns it on. Change any tracking values that still say google. The import can replace text in addresses for you |
 | Networks | Review search partners and the audience network on purpose. Both can spend without anyone having chosen them |
 | Locations | Confirm each campaign targets people in the place, not people interested in it |
-| Negatives | Confirm the shared negative lists arrived and are attached |
+| Negatives | Confirm the shared negative lists arrived and are attached. Microsoft has no broad negative. One from Google is treated as a phrase, so it blocks less |
 | Ads and assets | Open them. Check that nothing was cut or disapproved under Microsoft's own policies |
 | Automated campaigns | An imported Performance Max campaign is read line by line before it is switched on |
 
@@ -97,7 +97,7 @@ The UET tag on every page, a conversion goal for each real outcome with value wh
 | Analytics shows google for these clicks | A tracking value was copied | The final address and the suffix |
 
 ### 5. Use what is different here
-Microsoft can adjust bids by LinkedIn profile, which means company, industry and job function, in the markets where that is offered. For a B2B advertiser that is worth a test as a bid adjustment on search campaigns. The test is in the reference. Check the account's own device and hour reports before assuming who the audience is.
+Microsoft can adjust bids by LinkedIn profile, which means company, industry and job function, in the markets where that is offered. On search it changes the bid and does not limit who sees the ad. For a B2B advertiser that is worth a test as a bid adjustment on search campaigns. The test is in the reference. Check the account's own device and hour reports before assuming who the audience is.
 
 ### 6. Run it as its own account
 
@@ -158,7 +158,7 @@ A made up desk shop imported its two Google search campaigns and asked why Micro
 | 1 | No UET tag on the site. The imported conversion goal has recorded nothing | Add the UET tag, create a purchase goal with value, place one test order | Sales start to show. Until then no result can be judged | Remove the tag |
 | 2 | The import is scheduled daily | Change to a one time import and manage Microsoft by hand | Fixes 3 and 4 are not overwritten tomorrow | Schedule it again |
 | 3 | The non brand campaign has Google's daily budget of 90 and a target cost learned on Google | Lower the budget to 15 a day and remove the target | Spend fits the smaller volume while Microsoft collects its own data | Set both back |
-| 4 | The audience network is on and took 41% of the week's spend | Turn it off for search campaigns for now | Spend goes to searches only | Turn it back on as a test later |
+| 4 | The audience network took 41% of the week's spend | Choose the narrowest network option the ad groups offer and exclude the sites with spend and no visits worth having | More of the spend goes to searches | Set the option back and lift the exclusions |
 | 5 | The final address ends in `utm_source=google` | Change it to `utm_source=bing` | Analytics stops giving these visits to Google | Change it back |
 
 The budget of 15 comes from the sum. The shop's analytics showed 1,000 organic visits from Bing and 9,000 from Google in the same quarter. So 90 times a ninth is 10, and half on top makes 15.

@@ -29,15 +29,15 @@ Screens, names and what an import carries change. Each check names the job of a 
 - [ ] **3.3 Excluded places came along.**
 - [ ] **3.4 Language is right.**
 - [ ] **3.5 The network of search partners was chosen.** **Fault** is on with nobody reading it. **Fix** by looking at it as its own line in the report, then excluding poor sites or switching it off.
-- [ ] **3.6 The audience network was chosen.** **Fault** is spend outside search in a search campaign. **Fix** by switching it off where that is offered, or with an exclusion or a cut in the bid where it is not.
-- [ ] **3.7 The schedule uses the right clock.** **Fault** is hours that moved. **Fix** by comparing one campaign with the Google one.
+- [ ] **3.6 The audience network was chosen.** **Fault** is spend outside search in a search campaign. **Fix** with the narrowest option offered under ad distribution on the ad group, then with site exclusions read from the report by website address. Microsoft took away the bid adjustment for this network in 2023, and a full switch off may not be offered. Read its current page before promising one.
+- [ ] **3.7 The schedule uses the right clock.** Microsoft runs an ad schedule on the searcher's own time. **Fault** is hours that moved. **Fix** by comparing one campaign with the Google one.
 
 ## 4. Keywords and negatives
 
 - [ ] **4.1 Counts match.** Campaigns, ad groups, keywords, ads and negatives in both. **Fault** is fewer here. **Fix** by reading the import's report of what was skipped.
 - [ ] **4.2 Match types are as planned.** **Fault** is a phrase keyword that arrived as broad.
 - [ ] **4.3 Shared negative lists arrived and are attached** to each campaign. **Fault** is a list in the library with nothing linked.
-- [ ] **4.4 Negatives work as you expect here.** Match rules may differ from Google's. **Fix** by reading the search terms after a week and adding what slipped through.
+- [ ] **4.4 Negatives work as you expect here.** Microsoft has phrase and exact negatives only. A broad negative from Google is treated as a phrase, so two words in another order get through. Read in Microsoft's documentation on 26 December 2026. **Fix** by adding the other order as its own line, then reading the search terms after a week.
 - [ ] **4.5 Brand sits apart** here too, with its terms as negatives elsewhere.
 - [ ] **4.6 Its own search terms are read** every week at first. **Fault** is relying on the list from Google, since the words can differ. **Fix** through `search-terms-mining`.
 - [ ] **4.7 Keywords with too few searches** were left out. **Fault** is hundreds of lines that never show. **Fix** by wider phrase versions.
@@ -56,7 +56,7 @@ Screens, names and what an import carries change. Each check names the job of a 
 - [ ] **6.1 The UET tag is on every page,** the thank you page included. Look for requests to `bat.bing` in the browser's network tab.
 - [ ] **6.2 A conversion goal exists for each real outcome,** with value where there are sales.
 - [ ] **6.3 The goal has recorded a test** that is also in the business's records. **Fault** is a goal that says no recent activity.
-- [ ] **6.4 Google's tag was not counted on.** An imported goal with no tag behind it records nothing.
+- [ ] **6.4 Google's tag was not counted on.** Goals come across by default. An imported goal with no UET tag behind it records nothing.
 - [ ] **6.5 Consent is handled** where the law asks. **Fault** is a tag that ignores refusal, or conversions that vanish because no signal is sent.
 - [ ] **6.6 Auto tagging is on,** so that the click identifier is added.
 - [ ] **6.7 No tag still says google.** Read the final address, the tracking template and the suffix at each level. **Fault** is source google on Microsoft clicks, which gives its sales to Google in analytics.
@@ -76,7 +76,7 @@ Screens, names and what an import carries change. Each check names the job of a 
 1. Export the campaign list from Google with cost, conversions and status for the last full month.
 2. Mark what comes over. Meets its target, runs now, has its own page.
 3. Create the tag and the goals first, then test them. An import without tracking buys clicks you cannot judge.
-4. Import with everything paused, if the tool lets you choose. If not, pause at once.
+4. Import with everything paused. The option to pause new campaigns exists and was off by default in December 2026, so tick it. Look also at the options for budgets, bids and replaced text in addresses.
 5. Choose once and not on a schedule for the first import.
 6. Save the import's own report. It lists what was skipped or changed.
 7. Export both accounts with the same columns and compare them. `campaign-launch-check` has a script that lists each difference between two files. Google's export is the plan and Microsoft's is the build.
