@@ -1,0 +1,12 @@
+# First draft for check_rsa.py, with faults left in on purpose.
+headlines
+Electric Standing Desks For Home Offices
+Dual Motor Standing Desks
+SALE Ends Soon, Order Now!
+Dual Motor Standing Desks
+descriptions
+Order the best desk you will ever own! Free delivery in 3 days and a 10 year warranty on every frame today!
+Dual motor desks with a 10 year frame warranty. Free delivery in 3 days.
+paths
+electric-standing-desks
+desks

@@ -159,14 +159,14 @@ With the character count next to every line and the claims that need a yes at th
 9. **What to watch,** which is the date to look and what would make you change a line.
 
 ## Worked example
-A first draft for a made up desk shop was saved and checked. This is the result section the script printed, unedited.
+A first draft for a made up desk shop is in `assets/sample-draft.txt`. It was checked with `--keyword "standing desk"`. This is the result section the script printed, unedited.
 
 ```
 FAILED with 6 problem(s)
  - headline 1 is 10 over the 30 character limit
  - headline 4 repeats headline 2
- - description 1 is 15 over the 90 character limit
- - path 1 is 7 over the 15 character limit
+ - description 1 is 17 over the 90 character limit
+ - path 1 is 8 over the 15 character limit
  - headline 3 has an exclamation mark, which this check keeps out of headlines
  - description 1 has more than one exclamation mark
 
