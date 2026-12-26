@@ -20,8 +20,8 @@ Screens and names in Campaign Manager change. Each check names the job of a sett
 - [ ] **2.4 The size was read after exclusions.** **Fault** is under the minimum, or so large that it holds half a country. **Fix** by adding or removing one trait at a time and noting the size after each.
 - [ ] **2.5 Exclusions exist.** Own staff, competitors, customers, students, agencies and sellers to the same buyers. **Fault** is none.
 - [ ] **2.6 Sales and recruiting functions were considered.** They click on many things. **Fix** by excluding them when they never buy.
-- [ ] **2.7 Two campaigns do not share people.** **Fault** is the same manager in an industry campaign and in a size campaign. **Fix** by excluding one from the other or by merging.
-- [ ] **2.8 Automatic expansion was chosen on purpose.** **Fault** is on by default in a first test. **Fix** by switching it off and testing it later in its own campaign.
+- [ ] **2.7 Two ad sets do not share people.** **Fault** is the same manager in an audience by industry and in another by size. **Fix** by excluding one from the other or by merging.
+- [ ] **2.8 Automatic expansion was chosen on purpose.** **Fault** is on by default in a first test. **Fix** by switching it off and testing it later in its own ad set. The size forecast does not count the people it adds.
 - [ ] **2.9 Ads outside LinkedIn were chosen on purpose.** The same fault and the same fix.
 - [ ] **2.10 Place means where they work,** and the setting was read. **Fault** is people who were only visiting. **Fix** the option.
 - [ ] **2.11 Uploaded lists matched.** Read how many entries were found. **Fault** is a third found and nobody noticed. **Fix** by adding the web address and the full company name to each line.
@@ -33,7 +33,7 @@ Screens and names in Campaign Manager change. Each check names the job of a sett
 - [ ] **3.3 The first line works alone.** The text is cut after a few lines. **Fault** is the point sitting below the cut. **Fix** by moving it up and checking the preview on a phone.
 - [ ] **3.4 The picture says something.** **Fault** is people shaking hands. **Fix** with a page of the report, a chart, a screen or a face with a sentence.
 - [ ] **3.5 It names whom it is for** through the task and not by addressing the person. **Fix** by writing for month end close in firms with several sites.
-- [ ] **3.6 Two to four different ads run.** **Fault** is one ad, or six that differ in a word. **Fix** through `ad-creative-briefs`.
+- [ ] **3.6 Several different ads run.** Two to four is a starting value for a small budget. LinkedIn's own advice was at least four in an ad set when read on 26 December 2026. **Fault** is one ad, or six that differ in a word. **Fix** through `ad-creative-briefs`.
 - [ ] **3.7 A promoted post from a person has their yes.** **Fix** by asking in writing, with an end date.
 - [ ] **3.8 Proof is real.** Customer names and numbers have permission. **Fix** by removing what has none.
 
@@ -49,7 +49,7 @@ Screens and names in Campaign Manager change. Each check names the job of a sett
 
 ## 5. Budget and bids
 
-- [ ] **5.1 Few campaigns.** **Fault** is one budget cut into eight audiences. **Fix** by one or two until a cost per qualified lead is known.
+- [ ] **5.1 Few ad sets.** **Fault** is one budget cut into eight audiences. **Fix** by one or two until a cost per qualified lead is known.
 - [ ] **5.2 The daily budget buys several clicks.** Divide it by the click cost seen in the account. **Fault** is fewer than about five. **Fix** by merging, or by running fewer days.
 - [ ] **5.3 The bid method was chosen.** **Fault** is the default with nobody reading the cost. **Fix** by noting the cost for two weeks, then testing a limit.
 - [ ] **5.4 A bid limit does not choke it.** **Fault** is a budget that hardly spends. **Fix** by raising the limit in steps.

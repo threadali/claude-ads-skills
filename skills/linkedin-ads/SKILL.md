@@ -7,7 +7,7 @@ metadata:
 
 # LinkedIn Ads
 
-LinkedIn's strength is that an advertiser can choose people by their job and their employer. It charges for that. Clicks tend to cost more than on other platforms, so LinkedIn pays only when a customer is worth a lot and the audience is the right one. This skill checks the sums first, then builds the audience with care.
+LinkedIn's strength is that an advertiser can choose people by their job and their employer. That precision usually has a price, and the forecast for your own audience shows it. LinkedIn pays when a customer is worth a lot and the audience is the right one. This skill checks the sums first, then builds the audience with care.
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
@@ -70,10 +70,12 @@ The company side is industry, company size or an uploaded list of named accounts
 | Named companies and function | Sales works a list | The minimum size |
 
 ### 4. Check the size
-LinkedIn will not run an audience under 300 members and suggests 50,000 or more for most formats, as read on its help pages in December 2026. Read both again before relying on them. An audience of a few thousand spends slowly and dearly. If it is small by nature, plan a low daily spend and judge it over months.
+LinkedIn will not run an audience under 300 members and suggests 50,000 or more for most formats, as read on its help pages on 26 December 2026. Read both again before relying on them. An audience of a few thousand spends slowly and dearly. If it is small by nature, plan a low daily spend and judge it over months.
 
 ### 5. Start with clean delivery
-Switch off audience expansion and the audience network for the first weeks, so the first results describe the audience that was chosen. Add them back one at a time as tests, each in its own campaign.
+Switch off audience expansion and the audience network for the first weeks, so the first results describe the audience that was chosen. Both were on by default when LinkedIn's help pages were read on 26 December 2026. Add them back one at a time as tests, each in its own ad set.
+
+LinkedIn now has a campaign, then ad sets, then ads. The audience, the budget and the schedule sit on the ad set. Older guides call that level a campaign.
 
 ### 6. Match the objective and format to the job
 
@@ -82,7 +84,7 @@ Switch off audience expansion and the audience network for the first weeks, so t
 | Collect leads | Lead generation | An image, video or document ad with a lead gen form |
 | Send people to a page that converts | Website conversions | Single image, video or carousel |
 | Warm up a buying group before sales calls | Awareness, engagement or video views | Video, document ads and ads that promote a post from a named person at the company |
-| A direct message | Message or conversation ads | Rarely, and only with a real reason to write |
+| A direct message | Message or conversation ads | Rarely, and only with a real reason to write. They cannot target members in the European Union. Check in Campaign Manager that the format is still offered |
 
 ### 7. Choose the lead gen form or the landing page on purpose
 
@@ -98,7 +100,7 @@ Keep the form short, add one question that sorts, and send every lead to the CRM
 People who have never heard of the business seldom book a demo. A report, a tool, a template or a short video earns the first contact. The demo offer goes to people who engaged. The offer table is in the reference.
 
 ### 9. Set budget and bids
-LinkedIn's minimum is 10 a day for a campaign, as read on its pages in December 2026. That is a limit of the system and not a plan. Work the other way round.
+LinkedIn's minimum is USD 10 a day, and USD 100 for a new one with a lifetime budget, as read on its pages on 26 December 2026. That is a limit of the system and not a plan. Work the other way round.
 
 ```
 test budget    = expected cost per lead x leads needed to judge
