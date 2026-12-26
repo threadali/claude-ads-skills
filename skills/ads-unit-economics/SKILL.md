@@ -202,7 +202,7 @@ How the answer reads it. The shop loses money under a ROAS of 2.22 and should ai
 
 The shop's tag sends the value with tax. So the figure to watch in Google Ads is 2.67 for break even and not 2.22, and the 3.70 target becomes about 4.44. Without this line the owner would have read a ROAS of 2.50 as a small profit while losing money on each sale.
 
-**What would flip it.** With a page rate a quarter lower the highest click falls to 2.86, and the shop still fits. With a click cost a quarter higher it pays 1.94, and it still fits. Nothing single turns the verdict, so the limit here is budget.
+**What would flip it.** With a page rate a quarter lower the highest click falls to 2.86, and the shop still fits. With a click cost a quarter higher it pays 1.94, and it still fits. With a margin of 40% the highest click is 3.38, and it still fits. Nothing single turns the verdict, so the limit here is budget.
 
 ## Illustration
 Why the same cost can be a bargain or a disaster. Printer makers and coffee capsule brands such as Nespresso sell a machine once and supplies for years, so the first sale does not have to carry the whole cost of winning the buyer. A shop that sells one garden shed to each customer has only that sale. If both paid 80 for a customer, the first would need to know how many capsules people really go on to buy, and the second would need 80 of profit in the shed. The 80 is illustrative and no company's real cost is claimed.
