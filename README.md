@@ -6,7 +6,7 @@ Claude ads skills for Claude Code that find the wasted spend in a Google Ads or 
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-orange.svg)](#install-in-60-seconds)
 [![Skills 30](https://img.shields.io/badge/skills-30-brightgreen.svg)](#the-30-paid-ads-skills)
 [![Agents 8](https://img.shields.io/badge/agents-8-brightgreen.svg)](#the-paid-ads-agent-team)
-[![Scripts 9](https://img.shields.io/badge/scripts-9-brightgreen.svg)](#the-nine-scripts)
+[![Scripts 14](https://img.shields.io/badge/scripts-14-brightgreen.svg)](#the-fourteen-scripts)
 
 **Who it is for.** Business owners who pay for ads, in house marketers, PPC freelancers and agencies who want Claude to work on Google Ads and Facebook Ads the way a careful media buyer does.
 
@@ -51,7 +51,7 @@ cp -r claude-ads-skills/skills/* ~/.claude/skills/
 cp claude-ads-skills/agents/*.md ~/.claude/agents/
 ```
 
-Nine skills ship a small Python script. They need Python 3 and nothing else.
+Thirteen skills ship small Python scripts. They need Python 3 and nothing else.
 
 <details>
 <summary>Update or remove</summary>
@@ -136,13 +136,18 @@ flowchart LR
 | `youtube-ads` | Plan YouTube and Demand Gen campaigns and agree how video will be measured |
 | `tiktok-ads` | Check that TikTok fits the product and the creative supply, then size the structure |
 
-## The nine scripts
+## The fourteen scripts
 
-Sums and file reading are done by code, so a number in an answer is never a guess. Each script is plain Python with no installs and prints a table you can paste into a report. Seven ship with a sample file. The other two, `ads_math.py` and `forecast.py`, take your numbers on the command line.
+Sums and file reading are done by code, so a number in an answer is never a guess. Each script is plain Python with no installs and prints a table you can paste into a report. Twelve ship with a sample file. The other two, `ads_math.py` and `forecast.py`, take your numbers on the command line.
 
 | Skill | Script | What it prints |
 |---|---|---|
 | `search-terms-mining` | `mine_search_terms.py` | Word groups that never converted, new keywords, and the word groups to leave alone |
+| `search-terms-mining` | `check_negatives.py` | What a list of proposed negatives would block, and every converting search it would take with it |
+| `google-ads-audit` | `account_facts.py` | Winners held back by budget, keywords that bid twice, and conversion settings to look at |
+| `meta-ads-audit` | `meta_facts.py` | Each ad against its own best week, ad sets against the learning guide, and reach against spend |
+| `conversion-tracking-audit` | `reconcile.py` | Each platform beside your own orders by week, and the date the gap moved |
+| `ad-account-audit` | `money_gate.py` | The verdict from the 20 marks, and what the last budget increase really returned |
 | `ads-unit-economics` | `ads_math.py` | Break even ROAS, target cost, the highest affordable cost per click and the budget to learn |
 | `responsive-search-ads` | `check_rsa.py` | Every headline and description with its length, and each broken limit |
 | `ad-creative-testing` | `read_creative_test.py` | One call for each ad from an Ads Manager export, with the fair spend it used |
@@ -227,7 +232,7 @@ Claude can do the thinking work of a media buyer. It audits the account, plans t
 
 ### How do I audit a Google Ads account with Claude?
 
-Install the plugin, export your campaigns, keywords, search terms and conversion actions as CSV, put them in a folder and ask "Audit this Google Ads account". Claude starts with conversion tracking, walks 44 checks in eight areas and gives you the top five fixes ranked by the spend they touch. Anything it had no export for is marked not checked.
+Install the plugin, export your campaigns, keywords, search terms and conversion actions as CSV, put them in a folder and ask "Audit this Google Ads account". Claude starts with conversion tracking, walks 77 checks in eight areas and gives you the top five fixes ranked by the spend they touch. Anything it had no export for is marked not checked.
 
 ### Does it work for Facebook and Instagram ads?
 

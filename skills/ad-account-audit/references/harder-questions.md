@@ -16,7 +16,7 @@ Attribution says who touched a sale. It does not say what would have happened wi
 
 **Reading a region test**
 1. For the eight weeks before, work out the test regions' share of all sales. Say it was steady at 30%.
-2. During the test, multiply all sales outside the test regions by the same relation to get what was expected inside.
+2. During the test, work out what was expected inside from the sales outside. With a 30% share before, that is the sales outside times 30 and divided by 70.
 3. The difference between expected and real is the effect.
 4. Divide the spend that changed by the sales that changed. That is the cost of an extra sale.
 5. If the share swung between 25% and 35% before the test, a result inside that range means nothing.
