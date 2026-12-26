@@ -6,7 +6,7 @@ Claude ads skills for Claude Code that find the wasted spend in a Google Ads or 
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-orange.svg)](#install-in-60-seconds)
 [![Skills 30](https://img.shields.io/badge/skills-30-brightgreen.svg)](#the-30-paid-ads-skills)
 [![Agents 8](https://img.shields.io/badge/agents-8-brightgreen.svg)](#the-paid-ads-agent-team)
-[![Scripts 15](https://img.shields.io/badge/scripts-15-brightgreen.svg)](#the-fifteen-scripts)
+[![Scripts 23](https://img.shields.io/badge/scripts-23-brightgreen.svg)](#the-twenty-three-scripts)
 
 **Who it is for.** Business owners who pay for ads, in house marketers, PPC freelancers and agencies who want Claude to work on Google Ads and Facebook Ads the way a careful media buyer does.
 
@@ -51,7 +51,7 @@ cp -r claude-ads-skills/skills/* ~/.claude/skills/
 cp claude-ads-skills/agents/*.md ~/.claude/agents/
 ```
 
-Fourteen skills ship small Python scripts. They need Python 3 and nothing else.
+Eighteen skills ship small Python scripts. They need Python 3 and nothing else.
 
 <details>
 <summary>Update or remove</summary>
@@ -136,9 +136,9 @@ flowchart LR
 | `youtube-ads` | Plan YouTube and Demand Gen campaigns and agree how video will be measured |
 | `tiktok-ads` | Check that TikTok fits the product and the creative supply, then size the structure |
 
-## The fifteen scripts
+## The twenty three scripts
 
-Sums and file reading are done by code, so a number in an answer is never a guess. Each script is plain Python with no installs and prints a table you can paste into a report. Thirteen ship with a sample file. The other two, `ads_math.py` and `forecast.py`, take your numbers on the command line.
+Sums and file reading are done by code, so a number in an answer is never a guess. Each script is plain Python with no installs and prints a table you can paste into a report. Twenty run on a sample file that ships with the skill. The other three, `ads_math.py`, `true_margin.py` and `forecast.py`, take your numbers on the command line.
 
 | Skill | Script | What it prints |
 |---|---|---|
@@ -149,14 +149,22 @@ Sums and file reading are done by code, so a number in an answer is never a gues
 | `conversion-tracking-audit` | `reconcile.py` | Each platform beside your own orders by week, and the date the gap moved |
 | `ad-account-audit` | `money_gate.py` | The verdict from the 20 marks, and what the last budget increase really returned |
 | `ads-unit-economics` | `ads_math.py` | Break even ROAS, target cost, the highest affordable cost per click and the budget to learn |
+| `ads-unit-economics` | `true_margin.py` | The margin left after tax, delivery, fees and returns, and the month an ad cost is earned back |
 | `responsive-search-ads` | `check_rsa.py` | Every headline and description with its length, each broken limit, and numbers nobody has confirmed |
 | `conversion-tracking-setup` | `check_plan.py` | Faults in a tracking sheet, and every conversion no test has proven |
 | `ad-creative-testing` | `read_creative_test.py` | One call for each ad from an Ads Manager export, with the fair spend it used |
+| `ad-creative-testing` | `how_sure.py` | How much of each result could be luck, and the range its true cost sits in |
 | `ads-weekly-check` | `weekly_range.py` | This week against the range of the weeks before it, measure by measure |
 | `performance-max-campaigns` | `check_feed.py` | Product feed faults such as missing attributes, bad identifiers and promotional titles |
+| `performance-max-campaigns` | `credit_check.py` | Whether Performance Max added sales or took credit from your other campaigns |
 | `ads-budget-pacing` | `pacing.py` | Pace for each campaign and the daily budget that finishes the month on budget |
 | `quality-score-improvement` | `quality_score.py` | The spend sitting on each weak part of Quality Score, by ad group |
 | `paid-media-plan` | `forecast.py` | A low, middle and high forecast from your own ranges |
+| `paid-media-plan` | `compare_channels.py` | Ad channels side by side on your own ranges, and how many of them the budget can feed |
+| `google-ads-campaign-structure` | `check_structure.py` | What each planned campaign can buy, keywords in two places, and targets set too early |
+| `meta-ads-campaign-structure` | `check_adsets.py` | Results a week for each planned ad set against the learning guide |
+| `meta-ad-copy` | `check_copy.py` | Lengths, risky wording, numbers nobody confirmed, and versions that are too alike |
+| `ad-creative-briefs` | `check_script.py` | Whether the words of a video script fit its seconds |
 
 ## The paid ads agent team
 

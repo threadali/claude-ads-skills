@@ -85,9 +85,9 @@ Put the words people search for at the front, because long titles are cut off wh
 
 | Old | New | Why |
 |---|---|---|
-| Oslo 140 | Example Desk Co Oslo Electric Standing Desk 140 cm Oak | Nobody searches Oslo and means a desk |
-| BEST PRICE STANDING DESK 160 CM FREE SHIPPING! | Example Desk Co Electric Standing Desk 160 cm Black | Offers belong in their own fields |
-| Desk leg assembly kit part B | Example Desk Co Oslo Desk Leg, Right, Fits 120 to 160 cm | What it fits is what the buyer checks |
+| Oslo 140 | Electric Standing Desk 140 cm Oak, Dual Motor, Example Desk Co Oslo | Nobody searches Oslo and means a desk |
+| BEST PRICE STANDING DESK 160 CM FREE SHIPPING! | Electric Standing Desk 160 cm Black, Example Desk Co | Offers belong in their own fields |
+| Desk leg assembly kit part B | Desk Leg, Right, Fits Example Desk Co Oslo 120 to 160 cm | What it fits is what the buyer checks |
 
 ## 4b. Images
 
