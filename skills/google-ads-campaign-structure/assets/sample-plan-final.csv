@@ -1,0 +1,7 @@
+Campaign,Daily budget,Cost per conversion,Bid strategy,Ad group,Keyword,Match type,Landing page
+GOOG_Search_Brand_UK_Ongoing,10,,Maximise clicks with a bid limit,Brand,example desk co,Exact,/
+GOOG_Search_Brand_UK_Ongoing,10,,Maximise clicks with a bid limit,Brand,example desk co,Phrase,/
+GOOG_Search_NonBrand-StandingDesks_UK_Ongoing,88,126.90,Maximise conversions,Electric-Desks,electric standing desk,Exact,/standing-desks/electric
+GOOG_Search_NonBrand-StandingDesks_UK_Ongoing,88,126.90,Maximise conversions,Electric-Desks,electric standing desk,Phrase,/standing-desks/electric
+GOOG_Search_NonBrand-StandingDesks_UK_Ongoing,88,126.90,Maximise conversions,Dual-Motor-Desks,dual motor standing desk,Phrase,/standing-desks/dual-motor
+GOOG_Search_NonBrand-StandingDesks_UK_Ongoing,88,126.90,Maximise conversions,L-Shaped-Desks,l shaped standing desk,Phrase,/standing-desks/l-shaped
