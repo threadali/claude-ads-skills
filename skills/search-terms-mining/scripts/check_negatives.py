@@ -11,7 +11,8 @@ How a negative is applied here
   broad   every word is in the search, in any order
   phrase  the words are in the search, side by side and in that order
   exact   the search is those words and nothing else
-Plurals, misspellings and similar words are not covered, so near misses are listed apart.
+Plurals and similar words are not covered, so near misses are listed apart.
+Google also blocks misspellings of a negative. This check does not, so it may show a few too many.
 The whole export is tested. For a campaign level negative, export that campaign only.
 """
 import argparse

@@ -68,7 +68,7 @@ Before any fix, write down the date, the exact old value and the last full perio
 ### Move budget from a loser to a winner
 1. Confirm the winner loses impressions to budget and not to rank.
 2. Confirm it is not a brand campaign.
-3. Move a step of about a fifth of the winner's budget. Neither platform publishes a safe step size, so call it a cautious working rule.
+3. Move a step of about a fifth of the winner's budget. It is a cautious starting value and not a Google limit, so change it when the account's own history says otherwise.
 4. Hold it for a full week plus the conversion delay. Read the cost of the extra conversions and not only the new average.
 - **Undo** by moving the same amount back.
 

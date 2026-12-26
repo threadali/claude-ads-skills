@@ -76,7 +76,7 @@ conversions the budget can buy = monthly budget / target cost per conversion
 campaigns that can run on a target = that number / 30, rounded down
 ```
 
-Thirty a month is a working floor from practice. Google publishes no fixed minimum. Under 30 in total, plan one non brand campaign without a target. This sum overrules every wish for a tidier layout.
+Thirty a month is a working floor from practice. Google sets no fixed minimum for a target cost, and advises judging one over a period with at least 30 conversions. Under 30 in total, plan one non brand campaign without a target. This sum overrules every wish for a tidier layout.
 
 Then check one ad group in the same way. Divide its share of the daily budget by the usual click cost. An ad group that gets under about three clicks a day will take months to say anything, so merge it or launch it later.
 
@@ -146,7 +146,7 @@ Divide by 30.4, the average length of a month. Give brand what it needs, then pu
 
 ### 10. Direct the traffic
 Structure works only if each search reaches the group meant for it.
-- **Brand terms** go as phrase negatives into every non brand search campaign, misspellings and web address included.
+- **Brand terms** go as phrase negatives into every non brand search campaign, web address included. Google covers misspellings of a negative by itself.
 - **Never wanted words** go in one shared list, built from real search terms where they exist. Jobs, free and do it yourself are the usual first three. Test it with `search-terms-mining`.
 - **Between ad groups,** add an exact negative only when the same search keeps landing on the wrong page. A web of cross negatives nobody can read does more harm than the overlap.
 - **Search against Performance Max and Shopping.** Write down which campaign should own brand, best sellers and general searches.

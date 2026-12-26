@@ -111,7 +111,7 @@ def main():
     heads = [text for text, _ in items["headlines"]]
     for n, text in enumerate(heads, 1):
         if "!" in text:
-            errors.append(f"headline {n} has an exclamation mark, which Google does not allow in headlines")
+            errors.append(f"headline {n} has an exclamation mark, which this check keeps out of headlines")
         words = re.findall(r"[A-Za-z]{4,}", text)
         if any(word.isupper() for word in words):
             warnings.append(f"headline {n} has a word in capitals, which can be disapproved")

@@ -113,7 +113,7 @@ Add up cost and conversions per label with code. That table tells the owner more
 - **Searches already marked excluded** that still have cost. They were blocked during the window, so the saving has started.
 - **Converting terms with an absurd fit.** One conversion on an odd search is often a wrong click or a junk lead. Do not build an ad group on it.
 - **Terms that only convert on a soft action.** If the conversions column counts page views or carts, every winner in the file is in doubt. Check with `google-ads-audit` area 1.
-- **Other languages and misspellings** that name the same unwanted thing.
+- **Other languages** that name the same unwanted thing. Google covers misspellings of a negative by itself.
 - **Near me and place names** when the location setting is wide.
 
 ### 7. Build the add list

@@ -68,12 +68,12 @@ Confirm the current names in Google Ads, since these change.
 | Format | What the viewer gets | Fits |
 |---|---|---|
 | Skippable in stream | Plays before or during a video and can be skipped after five seconds | Direct response and consideration |
-| Non skippable in stream | A short ad that plays in full | Reach with one simple message |
+| Non skippable in stream | An ad that plays in full. Usually up to 15 seconds, and some kinds run up to 60 | Reach with one simple message |
 | Bumper | Six seconds that cannot be skipped | Reminders alongside a longer ad |
 | In feed | A thumbnail and text beside search results and in feeds. The viewer chooses to watch | Consideration, longer videos |
 | Shorts | Vertical video between Shorts | Phone reach and quick demonstrations |
 
-A Demand Gen campaign runs video and image ads across YouTube, Shorts, Discover and Gmail, and can extend to the Display Network. It is the one to use for sales or leads. Reach and view campaigns are for reach.
+A Demand Gen campaign runs video and image ads across YouTube, Shorts, Discover and Gmail, and can extend to the Display Network and Maps. Its places and the formats above were read in Google Ads Help on 26 December 2026. It is the one to use for sales or leads. Reach and view campaigns are for reach.
 
 ### 4. Make the first five seconds carry the ad
 Show the product and name the brand before the skip button appears. Open on the buyer's moment or the result, not on a logo sting. Say the offer aloud and put it on screen, because many people listen without watching and many watch without sound. End on one action.
@@ -98,7 +98,7 @@ Read the film with the second by second table in the reference. Scripts and brie
 | 4 | Google's ready made in market groups | Read their results apart |
 | 5 | Broad reach | Only with a film that sorts the audience itself |
 
-Exclude existing customers when the goal is new ones. Start with one or two and not with all five.
+Exclude existing customers when the goal is new ones. Optimised targeting is on by default and can reach past the audience you chose, so decide on it in the ad group settings. Start with one or two and not with all five.
 
 ### 6. Set the controls
 In Demand Gen, choose the channels on purpose and start with Google's own surfaces before adding the Display Network. Exclude placements that cannot be buyers, such as children's channels and games. Set content suitability to fit the brand. Cap how often one person sees a reach campaign. Read television screens apart, since people watch there and cannot click.

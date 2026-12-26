@@ -48,12 +48,12 @@ Start with the products that get the most spend. When two sources disagree, repo
 | Attribute | Note |
 |---|---|
 | id, title, description, link, image link, availability, price | Needed for every product. The id never changes once set |
-| brand | Needed for most products |
+| brand | Needed for new products. Films, books and recorded music are the exception |
 | gtin | Send it wherever the maker assigned one. Use mpn only when there is none |
 | condition | For used or refurbished goods |
 | colour, size, gender, age group, item group id | For clothing and anything sold in variants |
 | product type | Your own category path. Reports and campaign splits use it |
-| google product category | Where Google requires it |
+| google product category | Optional. Google assigns one, and yours can correct it |
 | custom labels 0 to 4 | Margin band, best sellers, season, price band, stock priority |
 
 A missing value is written as needs source. It is never filled with a guess.
@@ -78,7 +78,7 @@ Put the words people search for at the front, because long titles are cut off wh
 1. Take the twenty products with the most impressions and few clicks, and the twenty that never show.
 2. Collect the words buyers used from `search-terms-mining`.
 3. Write the new title beside the old one. Change only the title and note the date.
-4. Do it through a rule or a supplemental feed when there is one, so the shop's own product name stays as it is.
+4. Do it through an attribute rule or a second data source when there is one, so the shop's own product name stays as it is.
 5. Compare impressions and clicks for the same products after three to four weeks, against products you did not touch.
 
 **Before and after, made up.**
@@ -112,8 +112,8 @@ Build product groups and asset groups on product type, brand and custom labels, 
 - **Spreadsheets damage identifiers.** They drop a leading zero or show 5.90123E+12. Set the column to text before opening the file.
 - **An id that changes loses its history.** A new shop system often makes new ids. Map the old ones first.
 - **Two sources for one product.** A shop app and a file both send it, and the last one wins. Find out which.
-- **A rule nobody remembers.** Feed rules in Merchant Center can overwrite the file you are looking at. Read the final value there and not only the file.
-- **Automatic item updates hide a fault.** They patch price and stock from the page. Useful as a net and no reason to leave the feed wrong.
+- **A rule nobody remembers.** Attribute rules in Merchant Center, once called feed rules, can overwrite the file you are looking at. Read the final value there and not only the file.
+- **Automatic item updates hide a fault.** They patch price, stock and condition from the page and are on by default. Useful as a net and no reason to leave the feed wrong.
 - **One feed for two countries** carries one price and one language.
 - **Test products** and gift cards slip in from the shop system.
 

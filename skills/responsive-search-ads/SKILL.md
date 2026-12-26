@@ -21,7 +21,7 @@ Google mixes the headlines and descriptions you give it and shows up to three he
 **What is never done.**
 - No line goes out over its limit. A line that is one character over is rewritten, not trimmed mid word.
 - No number, rating, price, award, guarantee or customer count is invented to fill a slot. An empty slot is better than a false line.
-- No exclamation mark in a headline, at most one in a description, no words in capitals for emphasis and no phone number in the text. Google disapproves these.
+- No exclamation mark in a headline, at most one in a description, no words in capitals for emphasis and no phone number in the text. Google's editorial policy refuses repeated punctuation, gimmicky capitals and phone numbers in ad text. The rule on single exclamation marks is this skill's own cautious one, so read Google's page on punctuation and symbols when a line needs one.
 - No claim such as best, number one or cheapest goes out without proof on the page.
 - No trademark of another company, unless the business has the right to use it.
 - No promise that is only true on some days. "Delivered by Friday" is false every Thursday evening.
@@ -99,7 +99,7 @@ A description can be left out when space is short, so nothing a buyer must know 
 Two display paths of 15 characters or fewer that echo the theme. They need not exist as real addresses. They must not promise a page that is not there, so no /sale without a sale.
 
 ### 7. Pin sparingly, then write the assets
-**Pin only what must always show,** such as a legal line or the brand. Each pin removes combinations Google could have tested. When a position must hold a certain message, pin two or three different lines to it, so there is still a choice.
+**Pin only what must always show,** such as a legal line or the brand. Pin it to headline position 1 or 2 or to description position 1, because the third headline and the second description are not always shown. Each pin removes combinations Google could have tested. When a position must hold a certain message, pin two or three different lines to it, so there is still a choice.
 
 **Assets that ride with the ad.** At least four sitelinks with their own descriptions, a handful of callouts and one structured snippet set, each pointing at something real on the site. A sitelink leads to a different page than the ad. A callout adds a fact the headlines lack.
 
@@ -130,7 +130,7 @@ With the character count next to every line and the claims that need a yes at th
 
 ## Look in the places a quick pass misses
 - **Keyword insertion.** Use it only where every keyword in the group reads naturally in the line, misspellings and competitor names included. Its fallback text is counted.
-- **Lines Google makes itself.** Automatically created assets can add lines from the page. A weak page writes a weak ad.
+- **Lines Google makes itself.** Automatically created assets can add lines from the page. A weak page writes a weak ad. AI Max for Search campaigns switches this on together with final URL expansion, and a pin may not hold when Google picks another page. Read in Google Ads Help on 26 December 2026.
 - **Shared assets.** Account level sitelinks and callouts show with this ad too. Read them beside it.
 - **The page's own headline.** If the ad says something the page's first screen does not, the click is lost there.
 - **Currency, units and spelling** for the country the ad runs in.
@@ -167,7 +167,7 @@ FAILED with 6 problem(s)
  - headline 4 repeats headline 2
  - description 1 is 15 over the 90 character limit
  - path 1 is 7 over the 15 character limit
- - headline 3 has an exclamation mark, which Google does not allow in headlines
+ - headline 3 has an exclamation mark, which this check keeps out of headlines
  - description 1 has more than one exclamation mark
 
 4 thing(s) to look at

@@ -38,7 +38,7 @@ Performance Max runs across Search, Shopping, YouTube, Display, Discover, Gmail 
 | Thinking about Performance Max | Steps 1 to 3, and stop at the verdict |
 | Shopping ads do not show | Go to `references/feed.md` part 1. Nothing about bidding matters until products are approved |
 | Performance Max runs and looks great | Step 8 first. The question is where the sales came from |
-| Performance Max runs and looks bad | Signal, then feed, then pages, then target. Asset ratings come last |
+| Performance Max runs and looks bad | Signal, then feed, then pages, then target. The asset report comes last |
 | Lead business with no feed | The biggest risk is junk leads. Go ahead only when lead quality comes back from the CRM |
 | Shop with physical stores | Store goals and local stock add their own checks. Keep store visits out of the online return |
 | Large catalogue, many products never shown | Split by results, in step 5 |
@@ -80,7 +80,7 @@ The script reads a file. Open the ten best sellers yourself and compare price, s
 | Few conversions, tight budget | Standard Shopping or Search |
 | Clear a certain line or protect a margin | Standard Shopping with its own budget and priority |
 | Steady volume, many products, creative at hand | Performance Max |
-| Both | Give each its own products through a label. Never the same product in both by accident |
+| Both | Give each its own products through a label. When a product sits in both, Ad Rank decides which one shows, and Performance Max no longer goes first by default |
 
 ### 4. Decide how brand is handled
 Performance Max will happily take credit for people who were already searching for the brand.
@@ -92,7 +92,7 @@ Performance Max will happily take credit for people who were already searching f
 | The shop sells other makers' brands | Exclude only your shop's name. Excluding a maker you stock stops real sales |
 | Brand stays in on purpose | Write why, and report brand and other results apart |
 
-Check misspellings and the web address after a week. An exclusion list may not catch each spelling.
+Google says a brand exclusion also covers common misspellings and related brands. It may not know product names that only you sell, so read the search terms after a week. An option can keep Shopping ads serving for an excluded brand, so check how it is set. Read in Google Ads Help on 26 December 2026.
 
 ### 5. Build the groups
 **How many campaigns.** One, until there is a reason. Margin far apart, a country, a line that must have its own money, or a season. Each has to reach the volume in step 1 by itself.
@@ -113,7 +113,7 @@ Check misspellings and the web address after a week. An exclusion list may not c
 ### 6. Give signals and close the wrong doors
 - **Signals are hints and do not limit who is reached.** Use past buyers, high value customers and visitors to product pages, then search themes in customers' own words from `search-terms-mining`.
 - **Final URL expansion** lets Google send traffic to pages you did not choose. Keep it on only with exclusions for pages that should never take ad traffic, such as blog posts, careers, support, returns and login.
-- **Negative keywords** where the campaign accepts them. Use them for wrong meanings and not to steer.
+- **Negative keywords** in the campaign or the account. They work on Search and Shopping traffic only. Use them for wrong meanings and not to steer.
 - **Placement and content exclusions** at account level.
 - **New customers.** Bid more for them only when the customer list is fresh and the extra value comes from real repeat purchases.
 
@@ -121,7 +121,7 @@ Check misspellings and the web address after a week. An exclusion list may not c
 Start on maximise conversions or conversion value. Add a target only after weeks of real data, near what was actually achieved. Move it by a tenth to a fifth, and wait two weeks or a full conversion delay, whichever is longer. A target set above reality shows as spend that dries up. A target set far below it shows as spend that runs to its limit on poor sales.
 
 ### 8. Read what the reports allow, then ask the one question
-Channel level reporting, search term insights, asset ratings and placement reports show part of the picture. State what was visible. Asset ratings compare your assets with each other, so a set of dull ones still has a best.
+Channel level reporting, search term insights, the asset report and placement reports show part of the picture. State what was visible. The asset report shows figures for each asset, and Google calls its ratios directional only, because assets are served together. A set of dull ones still has a best.
 
 **The one question.** Did total sales across Search, Shopping and Performance Max go up, or did Performance Max only move credit from the other two? Put the periods in a file like `assets/sample-periods.csv` and run this.
 

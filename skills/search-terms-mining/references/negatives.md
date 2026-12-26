@@ -12,8 +12,9 @@ A negative does not work like a normal keyword of the same type. Normal keywords
 - **Broad on one word is the strongest line you can write.** It blocks every search with that word anywhere in it.
 - **Broad on two words needs both.** Order does not matter.
 - **Phrase keeps the order.** Another word in the middle breaks it.
-- **Plurals and similar words need their own lines.** Write desk and desks. How misspellings are handled can change, so read Google's help page before relying on it either way.
-- **Symbols** can be ignored or refused. Write words.
+- **Plurals and similar words need their own lines.** Write desk and desks. Misspellings and capitals are covered by Google by themselves, so they need no line of their own. Read in Google Ads Help on 26 December 2026. Other platforms may differ.
+- **Symbols** are mostly ignored or refused. The ampersand, accents and the asterisk count. Write words.
+- **Very long searches** can get past a negative. Google's page speaks of searches with more than 16 words.
 
 ## Which match type
 

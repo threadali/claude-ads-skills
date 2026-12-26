@@ -69,7 +69,7 @@ These come from the usual sum for two rates, at 80% power and 95% certainty, for
 
 **Google responsive search ads.** Lines are mixed by the system, so there is no clean test of one line. Compare whole ads with different angles in one ad group, or replace the least used lines and compare full periods. An ad experiment is cleaner when there is volume.
 
-**Google Performance Max.** One asset group with a new theme beside the old one, for some weeks. Asset ratings compare your own assets only.
+**Google Performance Max.** One asset group with a new theme beside the old one, for some weeks. The asset report compares your own assets only.
 
 ## A calendar that keeps going
 
