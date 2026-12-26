@@ -1,0 +1,21 @@
+Check,Mark
+T1,Fail
+T2,Fail
+T3,Pass
+T4,Pass
+P1,Pass
+P2,Not checked
+P3,Not checked
+P4,Part
+R1,Fail
+R2,Fail
+R3,Pass
+R4,Pass
+M1,Pass
+M2,Not checked
+M3,Not checked
+M4,Does not apply
+C1,Fail
+C2,Pass
+C3,Not checked
+C4,Fail
