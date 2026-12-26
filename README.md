@@ -315,7 +315,7 @@ All sets install the same way and work together. The hub that lists them all is 
 | [Answerable](https://github.com/threadali/claude-aeo) | AEO and getting named in AI answers |
 | [SEO Agency Autopilot](https://github.com/threadali/claude-seo-agency) | Running an SEO agency day to day |
 | [Converted](https://github.com/threadali/claude-cro) | Conversion rate optimisation |
-| [Measured](https://github.com/threadali/claude-ga4-analytics) | Analytics and tracking |
+| [Measured](https://github.com/threadali/claude-tracking-analytics) | Analytics and tracking |
 | [Human Touch](https://github.com/threadali/claude-copywriting) | Copywriting that reads like a person |
 | [Scroll Stopper](https://github.com/threadali/claude-video-skills) | Short video |
 | [Feed Worthy](https://github.com/threadali/claude-social-media) | Social media content |
