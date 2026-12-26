@@ -2,7 +2,7 @@
 
 Forty five checks in the order they stop or slow an ad, then the daily lead routine, how to ask for reviews, what to do about a bad lead and how to set the bid.
 
-This product changes often. The facts marked (Google) were read on Google's help pages on 22 December 2026. Everything else is method. Which papers, categories and countries apply is shown in the sign up flow, so read it there and not in a guide.
+This product changes often. The facts marked (Google) were read on Google's help pages on 26 December 2026. Everything else is method. Which papers, categories and countries apply is shown in the sign up flow, so read it there and not in a guide.
 
 ## 1. Can it run at all
 
@@ -11,7 +11,7 @@ This product changes often. The facts marked (Google) were read on Google's help
 - [ ] **1.3 Names agree.** Registration, licence, insurance, Business Profile and invoice. **Fault** is Ltd on one and a trading name on the other with nothing to link them. **Fix** at the source.
 - [ ] **1.4 The Business Profile is live** and connected. **Fault** is a suspended profile. **Fix** that first, since the ad leans on it.
 - [ ] **1.5 Billing works.** **Fix** is the owner's.
-- [ ] **1.6 The budget is not used up.** **Fault** is a weekly sum that buys three leads. **Fix** with the sum in the skill.
+- [ ] **1.6 The budget is not used up.** **Fault** is a sum that buys three leads a week. **Fix** with the sum in the skill.
 - [ ] **1.7 It is not paused.** Holidays, a trial, a forgotten switch.
 - [ ] **1.8 Hours allow it.** Look at the ad hours as well as the opening hours.
 
@@ -24,15 +24,15 @@ This product changes often. The facts marked (Google) were read on Google's help
 - [ ] **2.5 The introduction says what you do.** Trade, towns, what is special and true. **Fault** is quality service at great prices.
 - [ ] **2.6 Photos are yours.** Team, van, finished work. **Fault** is stock pictures or another firm's job. **Fix** with ten taken on a phone this week, with the customer's leave.
 - [ ] **2.7 Years, licences and staff numbers are true** and the same as on the site.
-- [ ] **2.8 Old badge wording is gone.** Search the site, vans, signatures and other profiles for Google Guaranteed and Google Screened. A single Google Verified badge now covers all advertisers (Google). **Fix** by removing it.
+- [ ] **2.8 Old badge wording is gone.** Search the site, vans, signatures and other profiles for Google Guaranteed and Google Screened. A single Google Verified badge has replaced them for advertisers who pass verification (Google). **Fix** by removing the old wording.
 
 ## 3. Are leads answered
 
-- [ ] **3.1 Someone answers in every advertised hour.** Call it yourself at lunch, late and on Saturday. **Fault** is a machine. **Fix** with cover or shorter hours.
+- [ ] **3.1 Someone answers in every advertised hour.** Call it yourself at lunch, late and on Saturday. **Fault** is a machine, and a voicemail can be charged as a lead (Google). **Fix** with cover or shorter hours.
 - [ ] **3.2 Missed calls are called back,** within a time you have written down. Ten minutes is a good aim, because the next firm is one tap away.
 - [ ] **3.3 The greeting fits.** Name of the firm, name of the person, how can I help. **Fault** is hello.
 - [ ] **3.4 Messages are answered as fast as calls,** or that kind of lead is off.
-- [ ] **3.5 Booking leads land in the diary** and nobody books the same hour twice.
+- [ ] **3.5 Booking leads land in the diary,** where the country has them, and nobody books the same hour twice.
 - [ ] **3.6 Call recording is lawful here.** Ask what consent the law wants. **Fix** the announcement or switch it off.
 - [ ] **3.7 The person who answers can say yes.** Price range, next free slot, areas. **Fault** is we will ring you back on each call.
 - [ ] **3.8 The hand over is written.** Name, address, job and time reach whoever goes out.
@@ -100,7 +100,7 @@ Send one reminder after some days and then stop. Send the same message to each c
 | A job you do not do | Rate it, then look at your job types |
 | A town you do not serve | Rate it, then look at your areas |
 | Somebody only asking for prices | A real lead. Work on how the call is handled |
-| The same person again | Count once |
+| The same person again | Count once. A repeat within 15 days is not charged again (Google) |
 | Charged for something that never happened | Support for Google Ads, with the time and the charge. Do not call it a dispute if the account shows no such option |
 | Ten of a kind in one week | List them with times and look for one cause before writing to support |
 
@@ -115,3 +115,20 @@ Send one reminder after some days and then stop. Send the same message to each c
 | All of them | Over the limit | Lower the bid a step, wait two weeks, then compare with search |
 
 Enough leads means enough to have expected three jobs. At a booking rate of 30% that is ten leads.
+
+## 8. What the move into Google Ads changes
+
+Google's pages on the move were read on 26 December 2026. They are "Local Services Ads upgrade to Performance Max" and the page of questions that goes with it, both in Google Ads Help. Read them again when the notice comes, because the dates can move.
+
+| What | Before | After |
+|---|---|---|
+| Where it is run | The Local Services Ads account | A Performance Max campaign with a pay per lead goal in Google Ads |
+| What you may pay | A maximum for a lead, set by hand | A target cost per lead for the campaign. The manual maximum is no longer offered |
+| Budget | A weekly sum | A daily one. The weekly sum is divided by seven, and a month is held to 30.4 times the daily budget |
+| Bad leads | Automatic credits | No manual disputes either. Check the page for the credit rules that apply to you |
+| Badge and verification | In the account | They carry over |
+| Reports | In the account | They do not carry over, so download them before the date |
+
+**What to do in the week before.** Save the lead list, the reports and the settings. Work out the affordable cost per lead with the sum in the skill, since it becomes the target. Check that phone, message and booking leads are set as you want. Agree who reads the new campaign in the first week.
+
+**What does not change.** Someone still has to answer, job types and areas still decide which leads come, and the result is still the cost per booked job.

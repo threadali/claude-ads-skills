@@ -7,12 +7,14 @@ metadata:
 
 # Local Services Ads
 
-Local Services Ads are Google's ads for local trades and professions. The business pays for a lead, not a click, and there are no keywords to manage. What it controls is its profile, how fast it answers and what it is willing to pay. This product changes often. Facts marked (Google) were read on Google's help pages on 22 December 2026 and should be read again before money is spent on them.
+Local Services Ads are Google's ads for local trades and professions. The business pays for a lead, not a click, and there are no keywords to manage. What it controls is its profile, how fast it answers and what it is willing to pay. This product changes often. Facts marked (Google) were read on Google's help pages on 26 December 2026 and should be read again before money is spent on them.
+
+**The product is moving.** Google is moving Local Services Ads into Google Ads, where they run as Performance Max campaigns that pay per lead (Google). Its plan is a first group of home and storefront services in the United States from August 2026, wider groups late in 2026, and other countries and the remaining categories in 2027. Each advertiser gets a notice by email before the move. So the first question is which of the two places this account lives in. Part 8 of the reference lists what changes.
 
 **Source.** Built from the field method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)), refined on real client work.
 
 - This file holds the order of work, the ranking and credit facts and the report.
-- `references/profile-and-leads.md` holds forty five checks with their fixes, the daily lead routine, the review request and what to do with a bad lead.
+- `references/profile-and-leads.md` holds forty five checks with their fixes, the daily lead routine, the review request, what to do with a bad lead and what the move into Google Ads changes.
 - `scripts/read_leads.py` works out the cost per booked job and shows when calls are missed.
 
 ## Rules that matter
@@ -38,6 +40,7 @@ Local Services Ads are Google's ads for local trades and professions. The busine
 |---|---|
 | Not started | Steps 1 to 5. Eligibility first and no bid advice yet |
 | Stuck in verification | Names and dates on the papers, line by line. Nothing else can be done meanwhile but the review routine |
+| Moved, or a notice of the move has come | Part 8 of the reference. Download the old reports first, since they do not carry over (Google) |
 | Live and no leads | The table When the ad is not showing |
 | Leads and no jobs | Phone first, then job types, then price. Run the script |
 | Many bad leads | The table A bad lead in the reference. Then the settings that let them in |
@@ -50,7 +53,7 @@ Local Services Ads are Google's ads for local trades and professions. The busine
 
 ### 1. Ask five things first
 1. The service category, country and towns.
-2. The status, which is not started, in verification, live or paused.
+2. The status, which is not started, in verification, live or paused, and whether the account is still in Local Services Ads or already in Google Ads.
 3. Who answers calls and messages, and during which hours.
 4. Average profit per job after costs, and the share of leads that become jobs.
 5. Review rating, count and the date of the last one, and whether licences and insurance are in date.
@@ -64,9 +67,9 @@ Availability depends on both category and country, and Google's lists change. Do
 
 | Often said | What Google's pages said on the day |
 |---|---|
-| Put Google Guaranteed on your site | A single Google Verified badge now covers all advertisers (Google). Remove the old wording |
+| Put Google Guaranteed on your site | A single Google Verified badge has replaced the older ones for advertisers who pass verification (Google). Some categories may not get a badge, so check yours. Remove the old wording |
 | The badge lifts your ranking | The change does not affect ranking (Google) |
-| Google pays customers back | The money back guarantee has been discontinued. Only jobs booked before 7 December 2025 could still be claimed (Google) |
+| Google pays customers back | The money back guarantee has been discontinued. It covered only jobs booked before 7 December 2025, with a claim within 30 days of the work (Google) |
 | You can dispute a lead for a refund | Leads are assessed by automated models. See step 7 |
 
 ### 4. Complete the setup
@@ -80,7 +83,7 @@ Go through parts 1 and 2 of the reference. In short, these must be true.
 - Message and booking leads are on only if someone answers them.
 
 ### 5. Explain ranking as Google states it
-- **The bid,** which is the most the business will pay for a lead.
+- **The bid,** which is the most the business will pay for a lead. After the move into Google Ads there is no such limit to set, and a target cost per lead takes its place (Google).
 - **How likely the ad is to produce a lead,** which includes responsiveness, what the customer searched for, relevance, and whether message or booking leads are on.
 - **Profile quality,** which includes rating, review count, response time, images and completed verification checks (Google).
 
@@ -94,7 +97,7 @@ Google publishes no weights. What the owner can do about it is the same whicheve
 | 2 | Job types, areas and profile text that match the jobs wanted | Hardly any lead is for the wrong job or place |
 | 3 | Finish the profile | Nothing in part 2 of the checks is open |
 | 4 | Ask every customer for a review, with no reward and no filtering | It happens without a reminder |
-| 5 | Set the bid from the business's own numbers | The cost per booked job sits under the limit |
+| 5 | Set the bid, or the target cost per lead after the move, from the business's own numbers | The cost per booked job sits under the limit |
 
 ```
 affordable cost per lead = profit per job x share of leads that book x share of profit to spend
@@ -104,7 +107,7 @@ example                  = 400 x 0.30 x 0.40 = 48
 Change one thing at a time and give it at least two weeks or enough leads to judge. A higher booking rate raises what you can pay, so answering better is also the way to bid more.
 
 ### 7. Handle leads and credits
-Google assesses leads with automated models. Invalid or low quality leads are not charged, and some charged leads are credited later, usually within 30 days, while the original charge still shows on the invoice (Google). Credits are not available for health care, tax specialists or advertisers in Europe, the Middle East and Africa (Google). Leads for a job type or area the business does not serve are no longer credited (Google), so keep those settings accurate. Rate every lead, which is feedback and not a refund request.
+Google assesses leads with automated models. Invalid or low quality leads are not charged, and some charged leads are credited later, usually within 30 days, while the original charge still shows on the invoice (Google). Credits are not available for health care, tax specialists or advertisers in Europe, the Middle East and Africa (Google). Leads for a job type or area the business does not serve are no longer credited (Google), so keep those settings accurate. A missed call can be charged as well. Google's page counts one in business hours when the caller stays on the line for more than 20 seconds, and one that leaves a voicemail. The same person coming back within 15 days is not charged again (Google). Rate every lead, which is feedback and not a refund request.
 
 ### 8. Report on booked jobs, with the script
 
@@ -136,7 +139,7 @@ One manual search proves little, because results depend on place and time. Use t
 - **Saturday afternoon and lunch time,** when the ad runs and the phone does not.
 - **The message inbox** nobody knew was on.
 - **The spam folder** of the address that receives leads.
-- **Job types added by the platform** since sign up.
+- **Job types nobody remembers ticking.** Read the list again, since what is on offer can change.
 - **The insurance date.**
 - **Old badge wording** on vans, invoices and directory pages.
 - **The invoice against the credits,** which arrive later.
