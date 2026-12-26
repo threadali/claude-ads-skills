@@ -4,7 +4,7 @@ How to make each common fix, what it does to delivery, and how to go back. Every
 
 Before any fix, note the date, the old value and the last two full weeks of spend, results and cost per result for what it touches.
 
-**Protect the learning.** Edits that restart learning go in together, once, on one day. Names, URL parameters and comments can be done at any time.
+**Protect the learning.** Edits that restart learning go in together, once, on one day. Names and comments can be done at any time. URL parameters wait for the edit day, as explained below.
 
 ## Minutes, low risk
 

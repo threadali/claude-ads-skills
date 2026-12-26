@@ -101,7 +101,7 @@ Mark the two you would run first and why. Let the person pick, then write only t
 
 | Part | What it does | Length that works |
 |---|---|---|
-| Primary text | Hook in the first line, then the reason to care and the next step | The hook fits before the see more cut, roughly the first 125 characters. Write one short and one longer version |
+| Primary text | Hook in the first line, then the reason to care and the next step | The hook fits before the see more cut, roughly the first 125 characters. That is a starting value, since Meta's ads guide gives lengths by format and placement. Write one short and one longer version |
 | Headline | The offer or outcome in plain words | Short enough to read at a glance, roughly 40 characters or fewer |
 | Description | A supporting detail, shown only in some placements | A few words |
 

@@ -88,7 +88,7 @@ Step it down in the same way when the season ends. When cash forces a sudden cut
 
 ## Worth knowing before you plan
 - **Learning restarts for the ad set that was edited,** so a merged account feels each edit more. That is the price of a simple layout, and the reason for the edit day.
-- **Two campaigns of one account do not simply bid each other up,** but they do split results, budget and what is learned.
+- **Two campaigns of one Page do not simply bid each other up.** Meta says it lets only one of the Page's ads into an auction and holds the others back, as read on 26 December 2026. So they lose delivery to each other instead, and they split results, budget and what is learned.
 - **Duplicating a good ad set to scale it** splits its results in two and starts one half from nothing. Raise the budget instead.
 - **A copied ad has no comments** unless it uses the existing post.
 - **The first days flatter or frighten.** The easiest buyers come first, and late sales are not in yet.

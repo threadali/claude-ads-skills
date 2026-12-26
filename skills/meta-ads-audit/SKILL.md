@@ -56,7 +56,7 @@ When two sources disagree, show both and ask. Meta saying 71 purchases and the s
 | Local business | 3.1, 3.6, 6.4 | An area so small that the same people see the ads for months | Learning at 50 results a week may never be reached. Judge by month and rotate ads more often |
 | Bookings and events | 1.4, 5.7, 4.8 | A budget that ran out before the last days, when people decide | Read by days left and not by calendar week |
 | App | None of area 6 | Tracking inside the app is outside this list | Cover structure and creative only and say so |
-| Housing, jobs, credit or another declared category | 4.6, 3.1 | The category was never declared, or targeting that it does not allow | Audience advice must stay inside what the category allows. Read Meta's current rules first |
+| Housing, jobs, financial products or another declared category | 4.6, 3.1 | The category was never declared, or targeting that it does not allow | Audience advice must stay inside what the category allows. Read Meta's current rules first |
 | Under about 400 a month | 2.3, 4.1 | Money split until nothing learns | One campaign, one ad set, a few clearly different ads |
 
 The 400 is a working line from practice in a mid price currency and not a rule from Meta. The real test is check 2.3.

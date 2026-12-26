@@ -20,7 +20,7 @@ The word you is not the trouble. "You pick the colour" is fine. The trouble is y
 ## Health and bodies
 
 - [ ] No cure, treatment or prevention unless the product is allowed to say so and the proof is at hand.
-- [ ] No before and after pictures, and no words that paint the same picture.
+- [ ] Before and after pictures only after reading Meta's page on health and wellness that day. It does not allow them for weight loss, and it treats some cosmetic work differently. The same goes for words that paint the same picture.
 - [ ] No ideal body, and nothing that makes a reader feel bad about theirs.
 - [ ] No number of kilos by a date.
 - [ ] A review that names a health result is a health claim. Quoting it does not make it safe.
@@ -31,7 +31,7 @@ The word you is not the trouble. "You pick the colour" is fine. The trouble is y
 - [ ] No income figure, unless it is typical and can be shown.
 - [ ] No "quit your job", no "passive", no pictures of cash.
 - [ ] Rates, fees and terms are on the page the ad leads to.
-- [ ] The special category for credit, jobs or housing is declared before the ad is made, where it applies.
+- [ ] The special category for financial products and services, jobs or housing is declared before the ad is made, where it applies.
 - **Rewrite toward** what the person will learn, do or pay.
 
 ## Proof
