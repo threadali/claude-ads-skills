@@ -1,0 +1,5 @@
+Conversion,Platform,Trigger,Sent from,Role,Count,Value,Currency,ID,Tested,Evidence
+Purchase,Google Ads,Order confirmation with an order number,browser,primary,every,Order total,GBP,Order number,2026-12-02,Seen in a test
+Purchase,Meta,Order confirmation with an order number,both,primary,every,Order total,GBP,,2026-12-02,Seen in a test
+Phone call,Google Ads,Click on the number,browser,primary,one,,,,,
+Add to cart,Google Ads,Item added,browser,secondary,every,,,,,Seen in the tag preview
