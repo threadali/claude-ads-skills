@@ -72,7 +72,7 @@ The windows are starting points from practice. The business's own time to decide
 **How many lists.** Begin with the first row and add the next only when it is over the floor and has something different to say. Two good lists beat six thin ones.
 
 ### 4. Check each list can serve
-Google needs at least 100 active people in a list from the last 30 days before it will serve on Search or Display, and keeps a person for up to 540 days. Those two figures were read on Google's help pages in December 2026. Meta keeps website visitors for up to 180 days. Confirm all three before relying on them. A list far below the floor is merged into a wider one instead of getting its own campaign.
+Google needs at least 100 active people in a list from the last 30 days before it will serve on Search, Display or YouTube, and keeps a person for up to 540 days. Meta keeps website visitors for up to 180 days in a list. LinkedIn needs 300 members. Microsoft's guide gives 1,000 people for a list on search. All were read on the platforms' own pages on 26 December 2026. Confirm the one you use before relying on it. A list far below the floor is merged into a wider one instead of getting its own campaign.
 
 | Size against the floor | Do |
 |---|---|
@@ -99,7 +99,7 @@ Paths are relative to this skill's folder. If `python` is not found, use `python
 Name the doubt that stopped them, then answer it. The table of messages by reason for leaving is in `references/lists-and-checks.md`. Three or four ads for each list, making different points, since a small list sees each one often. The ad speaks about the product and never about what the person did.
 
 ### 7. Upload customer lists the right way
-Only contacts collected with permission to be used for ads. Uploaded in the hashed form the platform asks for. Google's customer list feature also has its own account requirements, so check the account is eligible before planning around it. Set the date of the next refresh and who does it.
+Only contacts collected with permission to be used for ads. Uploaded in the hashed form the platform asks for. Google's customer list feature has its own account requirements. Accounts in good standing can observe and exclude with a list, and targeting it asks for a longer history and more past spend, so read the Customer Match policy page before planning around it. Set the date of the next refresh and who does it.
 
 ### 8. Use lookalikes and signals as hints
 Build them from the best customers, such as repeat buyers or closed deals, not from every visitor. On Meta a broad audience often does as well, so test it beside the lookalike. In Google's automated campaigns a list is a signal that points the system and does not fence it in.

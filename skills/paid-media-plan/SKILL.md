@@ -87,7 +87,7 @@ Find out with four looks.
 | Google Shopping and Performance Max | A shop has a clean product feed and proven purchase tracking | There are few sales a month, so the campaign cannot learn |
 | Meta, which is Facebook and Instagram | The product can be shown, the buyer is a consumer or a small business owner, and new creative can be made every month | There is no creative supply, or the audience is a few thousand named people |
 | YouTube and Demand Gen | Video exists or can be made, and search demand is already being met | It is asked to produce cheap last click sales by itself |
-| LinkedIn | The buyer is defined by job, seniority or company and a customer is worth thousands | The product is low priced. Clicks here often cost several times what they cost elsewhere |
+| LinkedIn | The buyer is defined by job, seniority or company and a customer is worth thousands | The product is low priced and the forecast shows clicks dearer than the sums allow |
 | TikTok | A consumer product shows well in short vertical video and someone can film new video every week or two | Nobody can make native video often |
 | Microsoft Ads | Google Search already pays and the buyers use work computers | It is the first channel for a small budget |
 | Local Services Ads | A local trade or profession is in an eligible category | The category or country is not eligible |

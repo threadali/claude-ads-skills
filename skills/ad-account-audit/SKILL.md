@@ -119,7 +119,7 @@ Use the table in the checklist. There is no score out of 100. A verdict is easie
 
 ### 7. When the verdict is Scale, write the step
 1. Raise one campaign, the one that beats the limit without brand and loses impressions to budget.
-2. By about a fifth. Neither Google nor Meta publishes a safe step size, so call it a cautious working rule.
+2. By about a fifth. It is a cautious starting value and the owner can change it.
 3. Hold it for a full week plus the sale delay.
 4. Read the cost of the extra sales on the business's own records.
 5. Carry on when it is under the limit. Go back when it is over. Wait when chance could explain it.

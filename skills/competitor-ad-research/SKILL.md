@@ -58,7 +58,7 @@ The Meta Ad Library for Facebook and Instagram, the Google Ads Transparency Cent
 - The first frame of each film and its caption.
 - The page behind the ad, first screen, on a phone.
 
-Search by the advertiser's name, by its web address and by its product names. Write down which names were tried. What each library shows differs by country and by type of ad, so note what it did not show.
+Search by the advertiser's name, by its web address and by its product names. Write down which names were tried. What each library shows differs by country and by type of ad, so note what it did not show. The table at the top of `references/what-to-look-for.md` lists it. TikTok's library covers Europe only.
 
 ### 3. Log every ad once
 Use the columns of `assets/sample-ad-log.csv`. Competitor, library, country, checked, started, concept, format, angle, offer, hook, page, person and evidence.

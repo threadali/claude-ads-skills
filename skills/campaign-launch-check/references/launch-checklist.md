@@ -15,7 +15,7 @@ Screens and default settings change. This list reflects the platforms as of Dece
 - [ ] **S7 The form or checkout completes on a phone. Critical.** Take it to the last step the owner agrees to. **Fails** when the message arrives nowhere. **Fix** with whoever runs the site.
 - [ ] **S8 Tracking parameters are on the links and survive.** Click a preview, then read the address bar on the last page. **Fails** when they vanish in a redirect. **Fix** the redirect.
 - [ ] **S9 Every claim, price and offer is true today and matches the page. Critical.** Tick each number in the ads against the page. **Fails** on one mismatch. **Fix** whichever is wrong, after asking.
-- [ ] **S10 Special categories and restricted products were declared. Critical.** Housing, jobs, credit, politics, health, alcohol, gambling and money are the subjects to ask about. **Fails** when the subject applies and nothing was declared. **Fix** by reading the platform's own policy page for it. See `ad-policy-disapprovals`.
+- [ ] **S10 Special categories and restricted products were declared. Critical.** Housing, jobs, financial products and services, politics and social issues, health, alcohol, gambling and money are the subjects to ask about. **Fails** when the subject applies and nothing was declared. **Fix** by reading the platform's own policy page for it. See `ad-policy-disapprovals`.
 - [ ] **S11 Names follow the account's pattern.** **Fails** on Copy of, or New campaign 3. **Fix** before launch, since reports hold on to names.
 - [ ] **S12 Start and end dates are set on purpose.** **Fails** on a sale with no end date, or an end date copied from last year. **Fix** both, and check the account's time zone.
 - [ ] **S13 Billing is active and no policy notice is open.** **Fails** on a declined card, a spending limit about to be reached or a restricted account. **Fix** is the owner's.
@@ -30,7 +30,7 @@ Screens and default settings change. This list reflects the platforms as of Dece
 - [ ] **G2 Location targeting is set to presence, unless interest in the place is wanted. Critical.** It sits under location options. **Fix** by choosing people in or regularly in the places.
 - [ ] **G3 Search partners were chosen on purpose.** **Fix** by clearing the box for a small launch.
 - [ ] **G4 The Display Network is off on a search campaign.** **Fix** by clearing the box in networks.
-- [ ] **G5 Match types follow the plan.** **Fails** when broad match was switched on for the whole campaign, or runs without conversion based bidding. **Fix** the setting, then read a few keywords to be sure.
+- [ ] **G5 Match types follow the plan.** **Fails** when broad match or AI Max was switched on for the whole campaign without a decision, or runs without conversion based bidding. **Fix** the setting, then read a few keywords to be sure.
 - [ ] **G6 The negative lists are attached.** **Fails** when a list exists and the campaign is not on it. **Fix** by attaching it, and test that it blocks none of the keywords.
 - [ ] **G7 Each ad group has an approved responsive search ad.** **Fails** on under review, on a text over the limit, or on a pin that leaves no choice. **Fix** through `responsive-search-ads`.
 - [ ] **G8 Assets are attached and point at real pages.** **Fails** on last year's sitelinks inherited from the account. **Fix** at campaign level.

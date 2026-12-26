@@ -38,7 +38,7 @@ Fifty two checks in eight areas, following a conversion from the site to the CRM
 - [ ] **4.2 Count is right.** One for leads, every for purchases. **Fault** is the reverse. **Fix** the setting.
 - [ ] **4.3 The order ID is sent.** **Fault** is purchases with no ID, so a repeat cannot be recognised. **Fix** by filling the ID field from the order number.
 - [ ] **4.4 Status and diagnostics are clean.** **Fault** is an action that is inactive or needs attention. **Fix** what the diagnostic names.
-- [ ] **4.5 Enhanced conversions work.** **Fault** is the setting on and the data empty, or a mix of two set up methods. **Fix** one method and read the diagnostics after a few days.
+- [ ] **4.5 Enhanced conversions work.** **Fault** is the setting on and the data empty, or a warning nobody opened. Data from more than one source is no longer a fault, because Google has taken it from the tag, Data Manager and the API together since April 2026. **Fix** the source that sends nothing and read the diagnostics after a few days.
 - [ ] **4.6 Campaign goals follow the account.** **Fault** is one campaign with its own old goal. **Fix** by returning it.
 - [ ] **4.7 The right columns are compared.** **Fault** is All conversions set beside the store. **Fix** by using Conversions, and the by conversion time version when comparing with the order book.
 - [ ] **4.8 Imports still run.** **Fault** is an import from an analytics property nobody uses now. **Fix** by removing it from bidding and noting the date.

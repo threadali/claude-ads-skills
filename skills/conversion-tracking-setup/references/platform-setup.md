@@ -4,7 +4,7 @@ Tick each line when it was seen on the screen. Names are the ones in use in Dece
 
 ## Before any platform
 - [ ] **The business owns the accounts.** Ad account, tag manager, analytics, pixel and call tracking have an administrator in the business's own name. **Fault** is the agency holding the only login. **Fix** this first, because moving later means starting the history again.
-- [ ] **Time zone and currency are right.** Look before the first campaign. **Fault** is an ad account in another zone or currency than the store. **Fix** early, since a used account may not let you change it.
+- [ ] **Time zone and currency are right.** Look before the first campaign. **Fault** is an ad account in another zone or currency than the store. **Fix** before anything runs. Google Ads does not let you change either later, so the way out is a new account. Meta closes the old ad account and opens a new one. Read on 26 December 2026.
 - [ ] **Names are plain.** "Lead form sent, contact page" and not "Conversion 3". Leave out treatment names and anything private.
 
 ## Google Ads
@@ -15,7 +15,7 @@ Tick each line when it was seen on the screen. Names are the ones in use in Dece
 - [ ] **Currency** sent with every value when the shop sells in more than one.
 - [ ] **Order number** in the transaction ID field, so a repeat of one order can be recognised.
 - [ ] **Click window.** Long enough for how people buy. Look at how long past sales took. When unknown, keep the platform's default and note it.
-- [ ] **Enhanced conversions.** On, with one method only. The diagnostics page should show that customer details arrive. **Fault** is a switch turned on and a field that sends nothing.
+- [ ] **Enhanced conversions.** On. Since 2026 it is a single switch for web and leads, and Google takes customer details from the tag, Data Manager and the API at the same time, so there is no method to choose. The diagnostics page should show that the details arrive. **Fault** is a switch turned on and a field that sends nothing.
 - [ ] **Base tag on every page** and the event on the success moment. With a tag manager, the conversion linker is there as well, so that click details are stored.
 - [ ] **Auto tagging on,** and the click ID still in the address after all redirects.
 - [ ] **Consent signals.** The tag gets the visitor's choice before it sends anything. Test yes, no and no answer.
@@ -47,7 +47,7 @@ Tick each line when it was seen on the screen. Names are the ones in use in Dece
 
 ## Microsoft Advertising
 - [ ] **Its own tag** is on every page, or arrives through the tag manager.
-- [ ] **Goals rebuilt and not only imported.** An import from Google Ads brings campaigns, so check that goals and their settings came along and work.
+- [ ] **Goals checked and not only imported.** An import from Google Ads brings conversion goals by default, and they record nothing until this platform's own tag is on the site. Open each goal and its settings and test it.
 - [ ] **Auto tagging on** and the click ID kept.
 
 ## LinkedIn, TikTok and Pinterest

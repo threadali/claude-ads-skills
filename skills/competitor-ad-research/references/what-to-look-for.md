@@ -4,6 +4,15 @@ Forty checks in the order of the work, then how to read an ad, what each finding
 
 The libraries change their screens, filters and the facts they publish. This list names the job of each step and not the button. When a fact is not on the page, write not shown.
 
+What each library said it shows, read on 26 December 2026.
+
+| Library | For every ad | Only for some |
+|---|---|---|
+| Meta Ad Library | The ad, its start date and the advertiser | Reach and targeting for ads shown in the EU and the UK. Spend and reach for political ads |
+| Google Ads Transparency Center | The ad, the advertiser's name and place, and who paid | Number of people reached and targeting in some regions, such as the EU |
+| LinkedIn Ad Library | The ad, its format, the advertiser and who paid | Run dates, impressions and targeting for ads in the EU |
+| TikTok Ad Library | Advertiser, first and last day shown, range of people reached | It covers Europe only, which means the EEA, Switzerland and the UK |
+
 ## 1. The right competitors
 
 - [ ] **1.1 Three kinds are on the list.** The one buyers name, the one that shows up beside you in search or in the feed, and one that sells another answer to the same need. **Fault** is five copies of your own business. **Fix** by asking sales who they lose to.

@@ -39,7 +39,7 @@ The dearest mistakes in paid ads are made in the first hour. A wrong location, a
 | Case | What changes |
 |---|---|
 | New campaign in a running account | Look hardest at overlap with what is live, and at rules that will touch it |
-| First campaign in a new account | Billing, verification, time zone and currency first. The last two are hard or impossible to change later |
+| First campaign in a new account | Billing, verification, time zone and currency first. The last two cannot be changed later in Google Ads, and Meta opens a new ad account instead |
 | Copied campaign | Walk every setting. Copies bring old dates, links, exclusions and names |
 | Rebuild of a live account | The way back is critical here. Old campaigns exported and paused, not removed |
 | Fixed date, such as a sale | Ads submitted early, end date set, and the ad to run after it already prepared |

@@ -140,7 +140,7 @@ Read from the top. The first row that fits is the verdict.
 
 A critical check that does not apply needs its reason in writing. P2 and P3 always apply to a business that wants to spend more.
 
-When the verdict is Scale, say by how much and how the result will be read. A step of about a fifth of the budget, held for a full week before the next one, is a cautious working rule. Neither Google nor Meta publishes a safe step size.
+When the verdict is Scale, say by how much and how the result will be read. A step of about a fifth of the budget, held for a full week before the next one, is a cautious starting value that the owner can change. One of Meta's own pages suggests no more than 20% a day.
 
 ## Things this checklist will not let you do
 
