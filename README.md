@@ -6,7 +6,7 @@ Claude ads skills for Claude Code that find the wasted spend in a Google Ads or 
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-orange.svg)](#install-in-60-seconds)
 [![Skills 30](https://img.shields.io/badge/skills-30-brightgreen.svg)](#the-30-paid-ads-skills)
 [![Agents 8](https://img.shields.io/badge/agents-8-brightgreen.svg)](#the-paid-ads-agent-team)
-[![Scripts 14](https://img.shields.io/badge/scripts-14-brightgreen.svg)](#the-fourteen-scripts)
+[![Scripts 15](https://img.shields.io/badge/scripts-15-brightgreen.svg)](#the-fifteen-scripts)
 
 **Who it is for.** Business owners who pay for ads, in house marketers, PPC freelancers and agencies who want Claude to work on Google Ads and Facebook Ads the way a careful media buyer does.
 
@@ -51,7 +51,7 @@ cp -r claude-ads-skills/skills/* ~/.claude/skills/
 cp claude-ads-skills/agents/*.md ~/.claude/agents/
 ```
 
-Thirteen skills ship small Python scripts. They need Python 3 and nothing else.
+Fourteen skills ship small Python scripts. They need Python 3 and nothing else.
 
 <details>
 <summary>Update or remove</summary>
@@ -136,9 +136,9 @@ flowchart LR
 | `youtube-ads` | Plan YouTube and Demand Gen campaigns and agree how video will be measured |
 | `tiktok-ads` | Check that TikTok fits the product and the creative supply, then size the structure |
 
-## The fourteen scripts
+## The fifteen scripts
 
-Sums and file reading are done by code, so a number in an answer is never a guess. Each script is plain Python with no installs and prints a table you can paste into a report. Twelve ship with a sample file. The other two, `ads_math.py` and `forecast.py`, take your numbers on the command line.
+Sums and file reading are done by code, so a number in an answer is never a guess. Each script is plain Python with no installs and prints a table you can paste into a report. Thirteen ship with a sample file. The other two, `ads_math.py` and `forecast.py`, take your numbers on the command line.
 
 | Skill | Script | What it prints |
 |---|---|---|
@@ -149,7 +149,8 @@ Sums and file reading are done by code, so a number in an answer is never a gues
 | `conversion-tracking-audit` | `reconcile.py` | Each platform beside your own orders by week, and the date the gap moved |
 | `ad-account-audit` | `money_gate.py` | The verdict from the 20 marks, and what the last budget increase really returned |
 | `ads-unit-economics` | `ads_math.py` | Break even ROAS, target cost, the highest affordable cost per click and the budget to learn |
-| `responsive-search-ads` | `check_rsa.py` | Every headline and description with its length, and each broken limit |
+| `responsive-search-ads` | `check_rsa.py` | Every headline and description with its length, each broken limit, and numbers nobody has confirmed |
+| `conversion-tracking-setup` | `check_plan.py` | Faults in a tracking sheet, and every conversion no test has proven |
 | `ad-creative-testing` | `read_creative_test.py` | One call for each ad from an Ads Manager export, with the fair spend it used |
 | `ads-weekly-check` | `weekly_range.py` | This week against the range of the weeks before it, measure by measure |
 | `performance-max-campaigns` | `check_feed.py` | Product feed faults such as missing attributes, bad identifiers and promotional titles |
