@@ -4,7 +4,7 @@ The shop and its numbers are made up for the example. It sells standing desks, r
 
 ## November 2026 in short
 
-Ads brought 71 orders in November at 76.06 each, which is 40% under the target of 126.90. Orders rose 11% on October while spend rose 4%. The main reason is that three kinds of wasted search were blocked on 6 November, so more of the Google budget reached people who buy.
+Ads brought 71 orders in November at 76.06 each, which is 40% under the target of 126.90. Orders rose 11% on October while spend rose 4%. The likeliest reason is that three kinds of wasted search were blocked on 6 November, so more of the Google budget reached people who buy. Seven more orders is also a step that chance can produce, so December will show whether it holds.
 
 ## Results against target
 
@@ -29,7 +29,7 @@ The platforms report 91 purchases between them and the store recorded 71 orders 
 
 | What moved | Why | Fact or best reading |
 |---|---|---|
-| Orders up 11% on 4% more spend | Three negative keywords went live on 6 November. Those searches cost 451.50 in October with no sale | Fact for the change and its date. Best reading for the size of its effect |
+| Orders up 11% on 4% more spend | Three negative keywords went live on 6 November. Those searches cost 451.50 in October with no sale | Fact for the change and its date. Best reading for its effect, because a move from 64 to 71 can happen by chance |
 | Meta cost per purchase steady | One new video replaced a worn out one in the main campaign | Fact |
 | The last five days look weak | Orders from late clicks are still arriving | Fact. Read those days again on 10 December |
 
