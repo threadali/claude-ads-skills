@@ -52,7 +52,7 @@ Tick each line when it was seen on the screen. Names are the ones in use in Dece
 
 ## LinkedIn, TikTok and Pinterest
 - [ ] **Base tag once** and the event on success and not on the page address, when the tool allows it.
-- [ ] **Windows written down.** Each platform has its own defaults for clicks and for views, and they decide how many sales it claims.
+- [ ] **Windows written down.** Each platform has its own defaults for clicks and for views, and they decide how many sales it claims. Read on the platforms' help pages on 26 December 2026. LinkedIn starts at 90 days for clicks and 90 for views. Google Ads starts at 30 days for clicks, 3 for engaged video views and 1 for views. Pinterest's conversion insights show 30 days for clicks and 1 for views when nobody has chosen. Meta offers 1 or 7 days for clicks and 1 for views, and its page names no default. TikTok's setting cannot be changed once the ad group is published. Read the window in the account, because someone may have changed it.
 - [ ] **Server feed** for those that carry real spend, with a shared event ID.
 - [ ] **Leads from forms inside the platform** go straight to the CRM.
 

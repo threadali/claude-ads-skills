@@ -108,6 +108,6 @@ Before any fix, note the date, the old value and the last two full weeks of spen
 - **Ads that share a name are not one ad.** Export the ad ID when names repeat. The script reads ad name within its ad set.
 - **Switched off items hide.** The default view and saved filters can leave out ads that spent money in the window. Filter by had delivery.
 - **Clicks (all) and link clicks differ a lot.** The first counts likes and profile taps. Use link clicks everywhere.
-- **A copied ad starts with no history** unless it uses the existing post.
-- **Changing the attribution setting changes what the results column shows.** Save an export before touching it.
+- **A copied ad keeps likes and comments only if you ask.** Duplicating offers a box to show existing reactions, comments and shares on new ads. Its results are counted apart from the original's, so compare the two by ad ID.
+- **Changing the attribution setting changes what the results column shows.** Save an export before touching it. Meta's page, read on 26 December 2026, warns that results cannot be compared in the overview across ad sets with different attribution models, and points to its compare attribution settings feature.
 - **Breakdowns shift credit.** Results by age or placement can be missing or estimated for some actions, so do not switch a pocket off on one breakdown alone.

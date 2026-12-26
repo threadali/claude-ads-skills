@@ -57,7 +57,7 @@ Read headline, text, description, button, display address, assets and extensions
 ## 4. The page it leads to
 
 - [ ] **4.1 It opens for a stranger.** New window, no login, on a phone, on another network. **Fault** is an error, a holding page or a country block. **Fix** with the site's owner.
-- [ ] **4.2 It opens for a machine.** A firewall or a bot shield may turn the reviewer away. **Fix** by asking the host whether the platform's checker is blocked. Never by showing it a different page.
+- [ ] **4.2 It opens for a machine.** A firewall, a security plugin or a robots file may turn the reviewer away. Google names all three as causes of Destination not accessible, on its policy page read on 26 December 2026. **Fix** by asking the host whether the platform's checker is blocked. For Google that means letting AdsBot-Google and AdsBot-Google-Mobile through. Never by showing it a different page.
 - [ ] **4.3 The address shown and the address reached belong together.** Follow every redirect. **Fix** by using the final address.
 - [ ] **4.4 The page sells what the ad shows,** at that price and in stock.
 - [ ] **4.5 The business says who it is.** Name, address, a way to reach it, terms, returns and privacy. **Fix** by adding what is missing and true.

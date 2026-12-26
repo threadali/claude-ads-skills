@@ -142,7 +142,7 @@ ads that get a fair look each week = weekly budget / (cost per result x 2)
 About three to six clearly different ones suit most ad sets. Forty variants of one idea count as one. Briefs come from `ad-creative-briefs` and the test plan from `ad-creative-testing`.
 
 ### 9. Set the edit rules
-- One edit day a week. Significant edits can restart learning, so they go in together. Meta counts a new audience, a new creative, a new optimisation event and a pause among them, as read on 26 December 2026.
+- One edit day a week. Significant edits can restart learning, so they go in together. Meta's page on them, read on 26 December 2026, lists any change to targeting, creative or optimisation event, a new ad in the ad set, a changed bid strategy and a pause of seven days or longer. A large change of budget, bid or cost goal may count too, and a tiny one is unlikely to.
 - Budget moves in small steps with days between them. A step of about a fifth, then a full week before the next, is a starting value to adjust. One of Meta's own pages suggests raising a budget by no more than 20% a day.
 - No verdict in the first days. Wait for the learning phase or a full week, and for the days a sale takes to arrive.
 - Three things may be fixed at any hour. A dead page, a wrong price and a rejected ad.

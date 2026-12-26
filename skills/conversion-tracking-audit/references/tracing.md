@@ -45,6 +45,7 @@ What to filter for in the network tab. Keep the log on, or the thank you page wi
 | Google Analytics | `collect` | The event name |
 | Meta | `facebook.com/tr` | The event name in `ev` and the event ID in `eid` |
 | Microsoft Ads | `bat.bing` | The event sent |
+| Pinterest | `ct.pinterest.com` | The event sent |
 
 A server event never shows in the browser. Look for it in the platform's test view or in the sending tool's own log.
 

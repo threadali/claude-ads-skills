@@ -95,7 +95,7 @@ Never run old and new for the same searches at full budget for long. They split 
 
 ## Known traps
 - **A copied campaign copies its faults.** Old location options, broken templates and expired assets come along. Walk section 5 of the checks on the copy.
-- **A copy brings no history.** Bidding begins with what the account knows and not with what the old campaign learned.
+- **A copy brings no history.** Google Ads Help, read on 26 December 2026, says past performance and bid strategy learning are not carried over and the new campaign starts fresh.
 - **New ads wait for review.** Build and submit days before the switch.
 - **Uploaded sheets add and do not remove.** A keyword missing from the file stays live. Pause it in the file by name.
 - **Negatives at three levels.** Ad group, campaign and shared lists do not show in one view. Export all three before moving anything.

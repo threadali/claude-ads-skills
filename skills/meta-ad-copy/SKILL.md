@@ -101,8 +101,8 @@ Mark the two you would run first and why. Let the person pick, then write only t
 
 | Part | What it does | Length that works |
 |---|---|---|
-| Primary text | Hook in the first line, then the reason to care and the next step | The hook fits before the see more cut, roughly the first 125 characters. That is a starting value, since Meta's ads guide gives lengths by format and placement. Write one short and one longer version |
-| Headline | The offer or outcome in plain words | Short enough to read at a glance, roughly 40 characters or fewer |
+| Primary text | Hook in the first line, then the reason to care and the next step | The hook fits before the see more cut, roughly the first 125 characters. That is a starting value. Meta's ads guide gives lengths by format and placement, and for an image in Facebook Feed it recommended 50 to 150 characters when read on 26 December 2026. Write one short and one longer version |
+| Headline | The offer or outcome in plain words | Short enough to read at a glance, roughly 40 characters or fewer. Meta's guide recommends 27 for an image in Facebook Feed, so put the point in the first words |
 | Description | A supporting detail, shown only in some placements | A few words |
 
 These lengths are working guides. Meta trims text differently in each placement, so check the ad preview. Longer copy is fine when each line earns the next, above all for dear or new things.

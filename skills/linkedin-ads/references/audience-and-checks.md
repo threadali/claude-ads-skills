@@ -24,7 +24,7 @@ Screens and names in Campaign Manager change. Each check names the job of a sett
 - [ ] **2.8 Automatic expansion was chosen on purpose.** **Fault** is on by default in a first test. **Fix** by switching it off and testing it later in its own ad set. The size forecast does not count the people it adds.
 - [ ] **2.9 Ads outside LinkedIn were chosen on purpose.** The same fault and the same fix.
 - [ ] **2.10 Place means where they work,** and the setting was read. **Fault** is people who were only visiting. **Fix** the option.
-- [ ] **2.11 Uploaded lists matched.** Read how many entries were found. **Fault** is a third found and nobody noticed. **Fix** by adding the web address and the full company name to each line.
+- [ ] **2.11 Uploaded lists matched.** Read how many entries were found. **Fault** is a third found and nobody noticed. **Fix** by adding the web address and the full company name to each line. A rate shown as under 5% means that fewer than 300 members matched. Lists of people match on verified email addresses only. Read on LinkedIn's help page on 26 December 2026.
 
 ## 3. The offer and the ad
 
@@ -40,7 +40,7 @@ Screens and names in Campaign Manager change. Each check names the job of a sett
 ## 4. The form or the page
 
 - [ ] **4.1 The form asks for what sales uses.** **Fault** is nine fields, or a phone number nobody calls. **Fix** by keeping what decides the next step.
-- [ ] **4.2 One question sorts.** Company size, current tool, or timing, as a choice. **Fault** is a form that anyone can send with two taps, and a sales team that complains.
+- [ ] **4.2 One question sorts.** Company size, current tool, or timing, as a choice. A form takes up to three custom questions. **Fault** is a form that anyone can send with two taps, and a sales team that complains.
 - [ ] **4.3 A work email is asked for** when it matters, since profiles often hold a private one.
 - [ ] **4.4 The thank you says what happens next** and delivers the thing at once.
 - [ ] **4.5 The lead arrives.** Send a test. **Fault** is a file that somebody downloads on Fridays. **Fix** the connection to the CRM or a daily owner.
@@ -62,7 +62,7 @@ Screens and names in Campaign Manager change. Each check names the job of a sett
 - [ ] **6.3 Qualified leads and deals go back,** by upload or by a connection. **Fault** is the platform learning from every form alike.
 - [ ] **6.4 Retargeting lists were made on the first day,** even if unused.
 - [ ] **6.5 The report on who was reached is read monthly.** Function, seniority, company, industry. **Fault** is spend on people who cannot buy. **Fix** with an exclusion for the largest one, then look again.
-- [ ] **6.6 Conversions after a view only have their own column.**
+- [ ] **6.6 Conversions after a view only have their own column.** **Fault** is LinkedIn's default window, 90 days for clicks and for views, set beside a platform that counts 7 days. **Fix** by choosing the window on purpose. The change counts from that day and does not alter the past.
 
 ## Build the audience from real deals
 

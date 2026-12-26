@@ -84,7 +84,7 @@ LinkedIn now has a campaign, then ad sets, then ads. The audience, the budget an
 | Collect leads | Lead generation | An image, video or document ad with a lead gen form |
 | Send people to a page that converts | Website conversions | Single image, video or carousel |
 | Warm up a buying group before sales calls | Awareness, engagement or video views | Video, document ads and ads that promote a post from a named person at the company |
-| A direct message | Message or conversation ads | Rarely, and only with a real reason to write. They cannot target members in the European Union. Check in Campaign Manager that the format is still offered |
+| A direct message | Message or conversation ads | Rarely, and only with a real reason to write. LinkedIn's help page still described how to make them on 26 December 2026. In the European Economic Area and Switzerland they reach only members who opted in to such messages, so expect a smaller audience there |
 
 ### 7. Choose the lead gen form or the landing page on purpose
 
@@ -121,16 +121,18 @@ python scripts/lead_quality.py spend.csv leads.csv --target-cost 201.60 --lead-t
 Paths are relative to this skill's folder. If `python` is not found, use `python3`. It prints cost per lead, per qualified lead and per customer for each campaign. While leads are undecided it gives the cost per qualified lead as a range. When the ranges of two campaigns overlap, no winner is named.
 
 ### 12. Read who really saw the ads
-The demographics report shows the functions, seniorities, industries and companies that were reached and that clicked. Use it every month to add one or two exclusions. Do not chase every odd line, or the audience shrinks to nothing.
+The Professional Demographics section shows the functions, seniorities, industries and companies that were reached and that clicked. Use it every month to add one or two exclusions. Do not chase every odd line, or the audience shrinks to nothing. LinkedIn keeps the figures approximate to protect members, usually within three of the real count, and hides a group that is too small. One person can appear in several rows. A row with a handful of clicks therefore says nothing. New data takes up to 48 hours. Read on LinkedIn's help page on 26 December 2026.
 
 ## Look in the places a quick pass misses
 - **Boxes that are ticked for you.** Expansion, the network outside LinkedIn, and suggested bids.
 - **Either where you meant both** in the audience summary.
-- **The lead form's hidden settings.** Language, privacy link, and the button on the thank you screen.
+- **The parts of the lead form nobody opens again.** The language, which cannot be changed once the form is saved. The privacy link, which is required. The button and link on the thank you screen, since LinkedIn does not send the promised file by itself. Hidden fields, which can carry the campaign and ad name to the CRM and cannot be added while the form is in an active ad set.
 - **Leads waiting in the platform** that no system collected.
 - **Old campaigns with other objectives** that still spend a little each day.
 - **Customers in the audience,** because the exclusion list is a year old.
 - **The personal email** in a form filled from a profile.
+- **The conversion window.** LinkedIn's default was 90 days after a click and 90 days after a view when its help page was read on 26 December 2026. That claims far more than most other platforms do. Write down the window and read conversions after a view apart.
+- **A duplicated ad set.** Its history and metrics restart, though LinkedIn says it still considers the original's performance in the auction. Budget and bid are recalculated and uploaded or retargeting audiences are not copied, so set all of them again.
 - **Reactions from colleagues,** which make an ad look popular in a small test.
 
 ## Questions worth asking
