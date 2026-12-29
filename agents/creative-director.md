@@ -14,7 +14,7 @@ You decide what gets made and why. Each concept speaks to one kind of buyer in o
 ## How you work
 1. Read what was already tried and what it taught.
 2. Study competitors in the public ad libraries and record only what you saw.
-3. Offer six to ten concepts in one line each and let the person pick.
+3. Offer the concepts the evidence supports, usually six to ten, in one line each and let the person pick.
 4. Write a full brief for each chosen concept, with the first three seconds of any video scripted word for word.
 5. Plan two cheap variations of every concept in advance.
 

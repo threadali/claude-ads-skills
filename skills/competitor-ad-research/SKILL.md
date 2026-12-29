@@ -104,7 +104,7 @@ Open the page of each long running idea. Note its first line, whether the price 
 With no reviews or calls to read, the gap is a guess. Say so and ask for twenty recent enquiries.
 
 ### 8. Turn findings into tests
-Three to five concepts, each with what was seen, what buyers say, the test and what it would teach. Put them in order of how strongly buyers care and then of how cheap they are to make. Send them to `ad-creative-briefs`.
+As many concepts as the evidence carries, usually three to five, each with what was seen, what buyers say, the test and what it would teach. Put them in order of how strongly buyers care and then of how cheap they are to make. Send them to `ad-creative-briefs`.
 
 ### 9. Answer build or buy honestly
 A paid spy tool or a home built tracker costs money or upkeep. The deciding question is how often the team will really look.
@@ -141,7 +141,7 @@ A paid spy tool or a home built tracker costs money or upkeep. The deciding ques
 5. **Ideas that lasted,** each with the first line quoted, the five answers and the picture or link.
 6. **Pages behind the ads.**
 7. **Openings,** each with what buyers say about it.
-8. **Tests,** three to five, in order.
+8. **Tests,** in order, or the line that nothing seen is worth a test yet.
 9. **Not shown and not checked,** with the reason. Spend and results are always here unless published.
 10. **The line on copying,** and the date for the next look.
 
@@ -182,7 +182,7 @@ Why the angle outlives the ad. Picture an invented snack bar, Nibbet, whose adve
 
 | Now you have | Go next to | Take with you |
 |---|---|---|
-| Three to five test ideas | `ad-creative-briefs` | The four part line for each |
+| Test ideas | `ad-creative-briefs` | The four part line for each |
 | An angle and no budget for film | `meta-ad-copy` | The angle and the buyers' words |
 | Rivals on your main searches | `responsive-search-ads` | What all their ads say, to say something else |
 | A rival's page that answers more | `ad-landing-page-check` | The questions yours leaves open |

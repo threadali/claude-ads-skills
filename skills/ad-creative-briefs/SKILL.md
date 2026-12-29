@@ -17,7 +17,7 @@ When the platform picks the audience, the creative does the targeting. An ad tha
 
 ## Rules that matter
 
-**What needs a yes first.** Any production cost. Using a customer's review, name, face or voice. Any generated picture or voice. Every claim. Briefs are drafts, and nothing is produced or published from them without approval.
+**What needs a yes first.** Any production cost. Using a customer's review, name, face or voice. Any generated picture or voice. Any claim that the business's own pages or records do not hold. Briefs are drafts, and nothing is produced or published from them without approval.
 
 **What is never done.**
 - No invented testimonial, no actor presented as a customer, no result the business cannot show.
@@ -36,7 +36,7 @@ When the platform picks the audience, the creative does the targeting. An ad tha
 
 | Case | What changes |
 |---|---|
-| No ads yet | Six to ten options across at least four angles. You are finding out what people react to |
+| No ads yet | Usually six to ten options, across as many angles as the proof supports. You are finding out what people react to |
 | Winners are tired | Start from the message that won. New opening, new face, new format, same reason to buy |
 | Every past ad was one angle, often a discount | That angle rests. Offer options from the others only |
 | Only design, no filming | Still images and carousels, plus film made from existing photos. Say what real footage would add |
@@ -88,7 +88,7 @@ A buyer in a moment, an angle, a piece of proof and a format. Change at least tw
 **Then test each idea in one sentence.** "A person who ... sees ... and believes it because ..." If the end cannot be filled with real proof, the idea waits.
 
 ### 4. Offer the concepts as options
-Six to ten, one line each with the buyer, angle, proof and format. Add the effort, small, medium or large, and what each would teach. Mark the three you would make and why. Let the person pick. Then write full briefs only for the chosen ones.
+As many as the reviews, the proof and past ads support, usually six to ten. One line each with the buyer, angle, proof and format. Add the effort, small, medium or large, and what each would teach. Mark the three you would make and why. Let the person pick. Then write full briefs only for the chosen ones.
 
 When nobody can pick now, write the briefs for your own three and say that they were assumed.
 
@@ -114,7 +114,7 @@ When nobody can pick now, write the briefs for your own three and say that they 
 ### 6. Script the film
 **The first three seconds are written word for word,** because that is where most viewers decide to stay or scroll. A hook has three layers, and all three point at the same thing.
 - **Seen.** Something is already happening. No logo, no slow arrival.
-- **Said.** At most seven or eight words.
+- **Said.** Usually seven or eight words, which is about what three seconds hold.
 - **On screen.** The point in a few words, for people without sound.
 
 **Then the beats.** Show the product early, ideally within five seconds. Show the proof and do not only say it. Close with one ask and what the viewer gets.
