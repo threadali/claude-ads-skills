@@ -106,7 +106,7 @@ Rank the failed points by how early they hit the visitor, then by how many visit
 Then check the order against the figures. When many people start the form and few finish, group 5 moves to the top. When phones convert far below computers, look at 11 and 13 first.
 
 ### 5. Rewrite the top of the page
-A headline, a supporting line, button text, the line beside the button and the place for proof. Carry the ad's own words. Leave the rest of the page alone, so the effect can be traced. The order to write in is at the end of `references/page-checks.md`.
+A headline, a supporting line, button text, the line beside the button and the place for proof. Carry the ad's own words. Leave the rest of the page alone, so the effect can be traced. When the page also earns free search visits, keep the facts and terms that bring them, or make the change on a copy for ads. The order to write in is at the end of `references/page-checks.md`.
 
 Where the ad promises more than the page can keep, change the ad. A page cannot be rewritten into a price the shop does not offer.
 
@@ -140,7 +140,7 @@ Where the ad promises more than the page can keep, change the ad. A page cannot 
 - **The browser inside a social app,** where forms and payment buttons can behave in other ways.
 
 ## Questions worth asking
-- **Which is right, the price in the ad or on the page?** No default. The rewrite waits for it.
+- **Which is right, the price in the ad or on the page?** No default. Deliver the rewrite with the price left open.
 - **What do people ask before they buy?** Without an answer, use the reviews and mark the doubts as assumed.
 - **What proof can you show?** Without an answer, leave a marked gap in the draft.
 - **Can one page be changed for ads alone?** Recommended, yes, as a copy, so other visitors are not affected.
