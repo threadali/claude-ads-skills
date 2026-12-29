@@ -17,7 +17,7 @@ On Facebook and Instagram nobody asked to see the ad. The first line has to earn
 
 ## Rules that matter
 
-**What needs a yes first.** Every number, quote and result, from the business. Any use of a customer's name or face, from that customer. Publishing anything. The copy is a draft.
+**What needs a yes first.** Any number or result that the business's own pages or records do not hold. A claim on health, safety, law or a rival, even when the page makes it, needs proof from outside the business. Any use of a customer's name or face, from that customer. Publishing anything. The copy is a draft.
 
 **What is never done.**
 - No testimonial, review or statistic is invented, ever. A made up example is never shown as real.
@@ -58,10 +58,10 @@ On Facebook and Instagram nobody asked to see the ad. The first line has to earn
 - Tone, words the brand never uses, and anything that must be said.
 - What ran before and how it did.
 
-Write the facts one to a line in a plain text file. It feeds the check in step 8.
+Write the facts one to a line in a plain text file, with the page each came from. It feeds the check in step 8.
 
 ### 2. Gather real customer language
-Read at least thirty reviews, messages or call notes when they exist, the middling ones above all. Three star reviews name the doubts and five star ones name the result. Copy exact phrases into five lists.
+Read about thirty reviews, messages or call notes, or all there are, the middling ones above all. Three star reviews name the doubts and five star ones name the result. Copy exact phrases into five lists.
 
 | List | Listen for |
 |---|---|
@@ -76,7 +76,7 @@ Count how many people say a thing. A phrase that comes up nine times is an angle
 If no words are supplied, ask. If none exist, say that the copy is built on assumptions and mark each angle so.
 
 ### 3. Offer angles before writing
-Present five to eight angles in one line each. Each line has the buyer's moment, the idea and the proof behind it.
+Present the angles that the customers' words and the proof support, usually five to eight, in one line each. Each line has the buyer's moment, the idea and the proof behind it.
 
 | Angle | Pick it when |
 |---|---|
@@ -89,7 +89,7 @@ Present five to eight angles in one line each. Each line has the buyer's moment,
 | Founder's reason | There is a true and particular story |
 | Offer | The terms are good enough to be news |
 
-Mark the two you would run first and why. Let the person pick, then write only the chosen ones.
+Mark the two you would run first and why. Let the person pick, then write only the chosen ones. When nobody can pick now, write your two and say so.
 
 **How aware is the reader?** It sets where the copy starts.
 - Does not see a problem yet. Start with a scene.
@@ -175,7 +175,7 @@ Name each version by angle, concept and version, so results can be read by angle
 ## Questions worth asking
 - **What do customers say, word for word?** Paste twenty reviews. Nothing improves the copy more.
 - **What stops people from buying?** Without an answer, take it from the low reviews.
-- **Which of these can you prove?** Send the marked list. It cannot be skipped.
+- **Which of these can you prove?** Send only the lines the pages and records do not settle, and hold those lines back until the answer comes.
 - **Is there anything you must or must not say?** Recommended, ask it always in health, money and work.
 
 ## Output format
@@ -186,7 +186,7 @@ Name each version by angle, concept and version, so results can be read by angle
 2. **The test set.** Label, part, text, characters. For each angle a short and a long primary text, two headlines and one description.
 3. **Script result,** pasted.
 4. **Policy reading** for each version, with any rewrite explained.
-5. **Claims to confirm.** The claim, where it was found, or the words "not found".
+5. **Lines only the business can confirm.** The line, why it needs them, what was found, and room for the answer. Left out when there are none.
 6. **What each version is meant to teach,** in a line.
 7. **What the page should say** when the ad promises more than its first screen.
 
@@ -216,7 +216,7 @@ A made up desk shop supplied two lines from its reviews, "my back stopped aching
 
 "Back aching by 3pm?" tells the reader the ad knows something about their health, which Meta's rule on personal attributes does not allow. It was rewritten to describe the day and not the reader. The offer version was the problem version in other words, so it was dropped for the wobble angle.
 
-**What the script could not see.** The review "my back stopped aching by week two" is real and still stays out of the ad, since it promises a health result. "The line we hear most" passed every check and is a claim about how often people say it. It went on the list for the owner, with the 12 seconds, the 120 kg, the 10 year warranty, the 30 day trial and leave to use the quote.
+**What the script could not see.** The review "my back stopped aching by week two" is real and still stays out of the ad, since it promises a health result. "The line we hear most" passed every check and is a claim about how often people say it. It went on the list for the owner, with leave to use the quote. The 12 seconds, the 120 kg, the warranty and the trial stayed off it, since the shop's own pages state them.
 
 ## Illustration
 What naming a moment does. Picture an invented snack bar whose ad opens with "It is four o'clock and you have just been rude to the printer". The line says nothing about chocolate, peanuts or quality. It names a state everyone has met in themselves and their friends, and the bar is the way out. A line such as "delicious peanut bar with premium chocolate" could be true and could belong to anyone. For a small shop the same move is to name the moment its buyer knows, and then to say plainly what the thing is, since nobody knows the shop yet. The bar and its line are made up to show the reasoning.
@@ -227,7 +227,7 @@ What naming a moment does. Picture an invented snack bar whose ad opens with "It
 - The hook of each primary text fits in about the first 125 characters, and counts are shown.
 - The script ran on the final copy, and each line it marked is fixed or explained.
 - Every version was read against the list in step 8, with any rewrite explained.
-- Every number, quote and result is listed for the business to confirm.
+- Every number, quote and result is traced to a page or a record, or sits on the short list for the business.
 - Quotes match the review word for word.
 - A stranger can tell from each ad what is being sold.
 - The page repeats the promise, or the gap is reported.
