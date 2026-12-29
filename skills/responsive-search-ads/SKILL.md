@@ -16,7 +16,7 @@ Google mixes the headlines and descriptions you give it and shows up to three he
 
 ## Rules that matter
 
-**What needs a yes first.** Any upload or edit in the account. Any claim that the business and its pages have not stated. Any use of another company's name.
+**What needs a yes first.** Any upload or edit in the account. Any claim that neither the business nor its pages have stated. Any use of another company's name.
 
 **What is never done.**
 - No line goes out over its limit. A line that is one character over is rewritten, not trimmed mid word.
