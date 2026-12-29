@@ -142,7 +142,7 @@ The Professional Demographics section shows the functions, seniorities, industri
 - **What can you give a stranger that is worth their email?** Recommended, a template or checklist your own team uses.
 
 ## Output format
-**The plan is tables. The reasons are short bullets.** Every figure is labelled as given, measured, read on LinkedIn's pages with the date, or assumed.
+**The plan is tables. The reasons are short bullets.** Assumed figures are marked, and a figure from LinkedIn's pages carries the date it was read.
 
 1. **The verdict on fit,** with the sums.
 2. **The buyer,** with its source.

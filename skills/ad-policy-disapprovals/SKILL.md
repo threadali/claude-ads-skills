@@ -113,7 +113,7 @@ Four plain sentences with what was flagged, what was changed or why it already c
 Stop publishing new ads. Gather the business documents, finish any verification that is asked for, fix what is found, and send one clear appeal. List what is known, what is not known and what the platform has asked for. Say plainly that a new account is not the way round.
 
 ### 9. Leave a pre check behind
-Three to six lines, made from this case, which the team runs on future ads before they are sent in. Each is a question with a yes or no answer. "Does any line name the reader's health" works. "Follow the policy" does not.
+The few lines this case teaches, which the team runs on future ads before they are sent in. Each is a question with a yes or no answer. "Does any line name the reader's health" works. "Follow the policy" does not.
 
 ## Look in the places a quick pass misses
 - **Inherited assets.** An old sitelink or picture from the account level can stop a new ad.

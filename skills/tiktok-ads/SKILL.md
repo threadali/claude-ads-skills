@@ -153,7 +153,7 @@ A code catches only some buyers, since many forget it. So it shows the least tha
 - **What would make you stop?** Recommended, six weeks and twice the target cost per order in the shop's records.
 
 ## Output format
-**Tables for the fit, sums and plans. Short bullets for the readings.** Every figure is labelled as given, measured, read on TikTok's pages with the date, or assumed.
+**Tables for the fit, sums and plans. Short bullets for the readings.** Assumed figures are marked, and a figure from TikTok's pages carries the date it was read.
 
 1. **The answer.** Go, not yet or no, with the reason.
 2. **The fit check** with its three answers.

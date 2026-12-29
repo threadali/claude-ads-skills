@@ -125,7 +125,7 @@ Give the sheet, the open items with a name beside each, and the date from which 
 ## Questions worth asking
 - **What is a lead worth to you, and which ones are junk?** Recommended, count sent forms and real calls now, and send back qualified ones later.
 - **Which countries do you serve?** It decides what the banner has to do. Without an answer, plan for asking everywhere.
-- **Who can publish on the site and in the tag manager?** Without a name the plan waits.
+- **Who can publish on the site and in the tag manager?** Without a name the plan is still written, and the publishing steps stay open.
 - **May I send one test lead?** Without a yes the rows stay not proven.
 
 ## Output format

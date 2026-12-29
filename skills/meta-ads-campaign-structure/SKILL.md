@@ -190,7 +190,7 @@ A second ad set, a test campaign, retargeting, a second country. Each gets a num
 **The plan is tables, because someone will build from it. The reasons are short bullets.**
 
 1. **Conclusion.** How many campaigns and ad sets, and why not more.
-2. **The brief** in five lines, each figure marked given, measured or assumed.
+2. **The brief** in five lines, with assumed figures marked.
 3. **The learning sum.**
 4. **Structure table.** Campaign, objective, optimisation event, budget, audience, number of ads.
 5. **Settings.** Attribution setting, placements, exclusions, automatic changes on or off.

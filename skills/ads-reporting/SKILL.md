@@ -66,7 +66,7 @@ A report exists so someone can decide something. Most ads reports bury the answe
 | Leads | Spend, qualified leads, cost per qualified lead, customers won | Raw leads, share that qualify, calls answered | Form views, engagement |
 | Launch or awareness | Spend, people reached, searches for the name | Video views to a stated point | Likes |
 
-At most five in the headline. Every other figure has to earn its place by explaining one of them.
+Keep the headline to the few that decide, usually up to five. Every other figure has to earn its place by explaining one of them.
 
 ### 3. Work out the numbers with the script
 Put one row for each month and source in a CSV, in the shape of `assets/sample-months.csv`. The business's own count uses the source name Own records.

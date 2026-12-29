@@ -194,7 +194,7 @@ What goes live first, what is added later, and the number that has to be true be
 **The plan is tables, because someone will build from it. The reasons are short bullets.**
 
 1. **Conclusion.** How many campaigns, why that many, and what was left out.
-2. **The brief** in five lines, each figure marked given, measured or assumed.
+2. **The brief** in five lines, with assumed figures marked.
 3. **The ceiling sum.**
 4. **Structure table.** Campaign, daily budget, bid strategy, ad groups, match types, landing page.
 5. **Settings table** for each campaign. Location option, networks, language, schedule, conversion goal.
@@ -256,7 +256,7 @@ Why value and not product name decides a split. Picture an invented home store t
 - Daily budgets times 30.4 add up to the monthly figure.
 - The script ran on the final plan and reported no problem, or each remaining one has a written reason.
 - Every campaign and ad group name follows the one pattern.
-- Every figure is marked given, measured, worked out or assumed.
+- Every assumed or estimated figure is marked as one.
 - For a live account, each move has a date to look again and a way back.
 
 ## What comes next

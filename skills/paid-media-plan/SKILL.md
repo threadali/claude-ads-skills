@@ -167,7 +167,7 @@ Name one number from the business's own records for the whole plan, such as new 
 **The channel, forecast and phase parts are tables. The reasons are short bullets.**
 
 1. **Conclusion.** The channel, the budget and what it has to prove by when.
-2. **The brief** in seven lines, each figure marked given, measured or assumed.
+2. **The brief** in seven lines, with assumed figures marked.
 3. **The limit sum.**
 4. **Channel table** with a mark and a reason for each, ruled out ones included, and what would change the answer.
 5. **Comparison table** from the script, with sources.
